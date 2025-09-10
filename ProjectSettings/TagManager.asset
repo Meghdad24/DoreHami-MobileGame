@@ -2,8 +2,10 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Wall
+  - Food
   layers:
   - Default
   - TransparentFX
@@ -38,6 +40,17 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Back
+    uniqueID: 2656355089
+    locked: 0
+  - name: Middle
+    uniqueID: 1897840865
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Front
+    uniqueID: 4226304411
+    locked: 0
+  m_RenderingLayers:
+  - Default

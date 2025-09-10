@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 0ff35ea2a91fc0349b32b48cb6ab0c7a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2615377009518912820
+    second: fish-jumping_0
+  - first:
+      213: -259037001878430511
+    second: fish-jumping_1
+  - first:
+      213: 8098236719286914383
+    second: fish-jumping_2
+  - first:
+      213: 6556239761565470226
+    second: fish-jumping_3
+  - first:
+      213: -1930722341588966487
+    second: fish-jumping_4
+  - first:
+      213: 4625628729330347360
+    second: fish-jumping_5
+  - first:
+      213: 8692152771235823467
+    second: fish-jumping_6
+  - first:
+      213: 1976601692003509893
+    second: fish-jumping_7
+  - first:
+      213: 8975169283099439989
+    second: fish-jumping_8
+  - first:
+      213: 3215907755273685465
+    second: fish-jumping_9
+  - first:
+      213: -106961589937881856
+    second: fish-jumping_10
+  - first:
+      213: 7312068623251877050
+    second: fish-jumping_11
+  - first:
+      213: -2808749913317315587
+    second: fish-jumping_12
+  - first:
+      213: 8349140680289458230
+    second: fish-jumping_13
+  - first:
+      213: -908384584792301880
+    second: fish-jumping_14
+  - first:
+      213: 4812952446332251698
+    second: fish-jumping_15
+  - first:
+      213: -3619373878531653173
+    second: fish-jumping_16
+  - first:
+      213: 9105046579771745665
+    second: fish-jumping_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fish-jumping_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 793
+        width: 680
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccad6e9777054bbd0800000000000000
+      internalID: -2615377009518912820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_1
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 800
+        width: 637
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc9a5f1837b76cf0800000000000000
+      internalID: -259037001878430511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_2
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 806
+        width: 588
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d0f10d367b26070800000000000000
+      internalID: 8098236719286914383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_3
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 802
+        width: 534
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ec662a3517cfa50800000000000000
+      internalID: 6556239761565470226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_4
+      rect:
+        serializedVersion: 2
+        x: 3349
+        y: 783
+        width: 476
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3edad7242b435e0800000000000000
+      internalID: -1930722341588966487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_5
+      rect:
+        serializedVersion: 2
+        x: 4186
+        y: 763
+        width: 417
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06da39a52d8813040800000000000000
+      internalID: 4625628729330347360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_6
+      rect:
+        serializedVersion: 2
+        x: 4963
+        y: 744
+        width: 455
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f30f674eab0a870800000000000000
+      internalID: 8692152771235823467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_7
+      rect:
+        serializedVersion: 2
+        x: 5733
+        y: 724
+        width: 504
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5862e4234cc4e6b10800000000000000
+      internalID: 1976601692003509893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_8
+      rect:
+        serializedVersion: 2
+        x: 6505
+        y: 704
+        width: 550
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573b32619e43e8c70800000000000000
+      internalID: 8975169283099439989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 549
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d90387901331ac20800000000000000
+      internalID: 3215907755273685465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_10
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 25
+        width: 490
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d342b200ff38ef0800000000000000
+      internalID: -106961589937881856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_11
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 50
+        width: 427
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc253efbafa97560800000000000000
+      internalID: 7312068623251877050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_12
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 74
+        width: 464
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbefc1d5d05509d0800000000000000
+      internalID: -2808749913317315587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_13
+      rect:
+        serializedVersion: 2
+        x: 3262
+        y: 100
+        width: 538
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6389a6c863b1ed370800000000000000
+      internalID: 8349140680289458230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_14
+      rect:
+        serializedVersion: 2
+        x: 4034
+        y: 100
+        width: 605
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce93007805c463f0800000000000000
+      internalID: -908384584792301880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_15
+      rect:
+        serializedVersion: 2
+        x: 4814
+        y: 92
+        width: 663
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e2b74ffba0bc240800000000000000
+      internalID: 4812952446332251698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_16
+      rect:
+        serializedVersion: 2
+        x: 5601
+        y: 82
+        width: 712
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc10bcc32a665cdc0800000000000000
+      internalID: -3619373878531653173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish-jumping_17
+      rect:
+        serializedVersion: 2
+        x: 6398
+        y: 71
+        width: 750
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1852eaaaf9f9b5e70800000000000000
+      internalID: 9105046579771745665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fish-jumping_0: -2615377009518912820
+      fish-jumping_1: -259037001878430511
+      fish-jumping_10: -106961589937881856
+      fish-jumping_11: 7312068623251877050
+      fish-jumping_12: -2808749913317315587
+      fish-jumping_13: 8349140680289458230
+      fish-jumping_14: -908384584792301880
+      fish-jumping_15: 4812952446332251698
+      fish-jumping_16: -3619373878531653173
+      fish-jumping_17: 9105046579771745665
+      fish-jumping_2: 8098236719286914383
+      fish-jumping_3: 6556239761565470226
+      fish-jumping_4: -1930722341588966487
+      fish-jumping_5: 4625628729330347360
+      fish-jumping_6: 8692152771235823467
+      fish-jumping_7: 1976601692003509893
+      fish-jumping_8: 8975169283099439989
+      fish-jumping_9: 3215907755273685465
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
