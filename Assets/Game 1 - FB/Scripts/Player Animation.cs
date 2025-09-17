@@ -10,17 +10,17 @@ public class PlayerAnimation : MonoBehaviour
     {
         switch (playerMovementObject.GetState())
         {
-            case "IDLE":
+            case PlayerMovement.State.IDLE:
                 animator.SetBool("canGliding", false);
                 break;
-            case "RUNNING":
+            case PlayerMovement.State.RUNNING:
                 animator.SetBool("canGliding", false);
                 if (!animator.GetBool("isStart"))
                 {
                     animator.SetBool("isStart", true);
                 }
                 break;
-            case "GLIDING":
+            case PlayerMovement.State.GLIDING:
                 animator.SetBool("canGliding", true);
                 break;
         }

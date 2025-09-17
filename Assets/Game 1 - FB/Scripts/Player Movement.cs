@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
-    enum State
+    public enum State
     {
         IDLE,
         RUNNING,
@@ -65,9 +65,9 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    public string GetState()
+    public State GetState()
     {
-        return state.ToString();
+        return state;
     }
 
     void OnCollisionEnter2D(Collision2D col)
