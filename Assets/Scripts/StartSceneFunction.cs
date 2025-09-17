@@ -17,4 +17,14 @@ public class StartSceneFunction : MonoBehaviour
     {
         SceneManager.LoadScene(0);
     }
+
+    public void GoToFrozenBreaks()
+    {
+        SceneManager.LoadScene(3);
+    }
+
+    public void GoToRacingCar()
+    {
+        SceneManager.LoadScene(4);
+    }
 }
