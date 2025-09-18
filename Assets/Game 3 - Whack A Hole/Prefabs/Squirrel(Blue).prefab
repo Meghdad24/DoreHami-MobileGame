@@ -48,9 +48,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spriteRenderer: {fileID: 1867297250735390348}
   normalSprite: {fileID: 21300000, guid: 2f1a0f4610f7e244b88a7c6a186e35b2, type: 3}
-  getHitSprite: {fileID: 21300000, guid: 1c21e557b44f1cd4f8b26f7f54aa78cd, type: 3}
-  disappearDelay: 3
-  color: 
+  getHitSprite: {fileID: -2413806693520163455, guid: 6b7fb83103c5de0419ee84d89fe1ad49, type: 3}
+  playerColor: 0
 --- !u!70 &1763690845333607520
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

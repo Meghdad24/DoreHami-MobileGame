@@ -34,7 +34,7 @@ public class LapManager : MonoBehaviour
 
                 if (currentLap >= totalLaps)
                 {
-                    Debug.Log($"Player {playerNumber} Win!!");
+                    Debug.Log($"PenguinPlayer {playerNumber} Win!!");
                     Invoke("BackToMenu", 1f);
                 }
             }

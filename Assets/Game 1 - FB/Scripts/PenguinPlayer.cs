@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.XR;
 
-public class Player : MonoBehaviour
+public class PenguinPlayer : MonoBehaviour
 {
 
     public AudioClip eatSound;

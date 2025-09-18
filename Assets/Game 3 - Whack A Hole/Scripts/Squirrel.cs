@@ -11,31 +11,29 @@ public class Squirrel : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Sprite normalSprite;
     [SerializeField] private Sprite getHitSprite;
-    [SerializeField] private float disappearDelay;
 
     [SerializeField] private color playerColor;
-    
+
+    private bool isHiited = false;
+
+    private void Awake()
+    {
+        spriteRenderer.sprite = normalSprite;
+    }
 
     public string GetColor()
     {
         return playerColor.ToString();
     }
 
-    IEnumerator SpawnCycle()
-    {
-        spriteRenderer.sprite = normalSprite;
-        spriteRenderer.enabled = true;
-        yield return new WaitForSeconds(disappearDelay);
-        PassAway();
-    }
-
     public void GetHit()
     {
         spriteRenderer.sprite = getHitSprite;
+        isHiited = true;
     }
 
-    public void PassAway()
+    public bool GetIsHitted()
     {
-        spriteRenderer.enabled = false;
+        return isHiited; 
     }
 }

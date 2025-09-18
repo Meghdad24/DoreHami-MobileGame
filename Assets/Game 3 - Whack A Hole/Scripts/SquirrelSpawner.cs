@@ -6,6 +6,8 @@ public class SquirrelSpawner : MonoBehaviour
 {
     [SerializeField] private float redSpawnDelay = 3f;
     [SerializeField] private float blueSpawnDelay = 5f;
+    [SerializeField] private float redLifeTime = 3f;
+    [SerializeField] private float blueLifeTime = 3f;
 
     [SerializeField] private GameObject redSquirrel;
     [SerializeField] private GameObject blueSquirrel;
@@ -22,57 +24,64 @@ public class SquirrelSpawner : MonoBehaviour
             return;
         }
 
-        StartCoroutine(SpawnRedSquirrels());
-        StartCoroutine(SpawnBlueSquirrels());
+        StartCoroutine(SpawnCycleSquirrels(redSquirrel, redSpawnDelay, redLifeTime));
+        StartCoroutine(SpawnCycleSquirrels(blueSquirrel, blueSpawnDelay, blueLifeTime));
     }
 
-    IEnumerator SpawnRedSquirrels()
+    IEnumerator SpawnCycleSquirrels(GameObject prefabSquirrel, float spawnDelay, float lifeTime)
     {
+        GameObject spawnedSquirrel = null;
+        SpawnPoint spawnPoint = null;
         while (true)
         {
-            yield return new WaitForSeconds(redSpawnDelay);
+            yield return new WaitForSeconds(spawnDelay);
 
-            SpawnSquirrel(redSquirrel);
+            SpawnSquirrel(prefabSquirrel, out spawnedSquirrel, out spawnPoint);
+
+            if (spawnedSquirrel != null && spawnPoint != null)
+            {
+                yield return new WaitForSeconds(lifeTime);
+
+                DespawnSquirrel(spawnedSquirrel, spawnPoint);
+            }
+
         }
     }
 
-    IEnumerator SpawnBlueSquirrels()
-    {
-        while (true)
-        {
-            yield return new WaitForSeconds(blueSpawnDelay);
-
-            SpawnSquirrel(blueSquirrel);
-        }
-    }
-
-    void SpawnSquirrel(GameObject squirrelPrefab)
+    public SpawnPoint[] AvailableSpawnPoints()
     {
         SpawnPoint[] availableSpawns = spawnerPoints
             .Select(p => p.GetComponent<SpawnPoint>())
             .Where(sp => sp != null && !sp.isOccupied)
             .ToArray();
 
-        if (availableSpawns.Length == 0)
+        return availableSpawns;
+    }
+
+    private void SpawnSquirrel(GameObject squirrelPrefab, out GameObject spawnedSquirrel, out SpawnPoint spawnPoint)
+    {
+        spawnedSquirrel = null;
+        spawnPoint = null;
+
+        SpawnPoint[] availableSpawnPoints = AvailableSpawnPoints();
+
+        if (availableSpawnPoints.Length == 0)
         {
             Debug.LogWarning("No available spawn points!");
             return;
         }
 
-        SpawnPoint selectedSpawn = availableSpawns[Random.Range(0, availableSpawns.Length)];
-        Vector3 spawnPosition = selectedSpawn.transform.position;
+        spawnPoint = availableSpawnPoints[Random.Range(0, availableSpawnPoints.Length)];
+        
+        spawnPoint.SetOccupied(true);
+        
+        Vector3 spawnPosition = spawnPoint.transform.position;
 
-        GameObject squirrel = Instantiate(squirrelPrefab, spawnPosition, Quaternion.identity);
-
-        selectedSpawn.SetOccupied(true);
-
-        StartCoroutine(DespawnSquirrel(squirrel, selectedSpawn, 5f));
+        spawnedSquirrel = Instantiate(squirrelPrefab, spawnPosition, Quaternion.identity);
     }
 
-    IEnumerator DespawnSquirrel(GameObject squirrel, SpawnPoint point, float delay)
+    private void DespawnSquirrel(GameObject squirrel, SpawnPoint point)
     {
-        yield return new WaitForSeconds(delay);
-
         Destroy(squirrel);
         point.SetOccupied(false);
     }

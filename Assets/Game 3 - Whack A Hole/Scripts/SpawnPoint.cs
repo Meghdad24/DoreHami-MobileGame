@@ -7,6 +7,5 @@ public class SpawnPoint : MonoBehaviour
     public void SetOccupied(bool state)
     {
         isOccupied = state;
-        gameObject.SetActive(!state);
     }
 }

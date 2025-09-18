@@ -1,5 +1,5 @@
-using System;
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -7,66 +7,44 @@ using UnityEngine.SceneManagement;
 public class ScoreManager : MonoBehaviour
 {
 
-    [SerializeField] TextMeshProUGUI scorePlayer1Text;
-    [SerializeField] TextMeshProUGUI scorePlayer2Text;
+    [SerializeField] private List<TextMeshProUGUI> TextMeshProUGUIs = new List<TextMeshProUGUI>();
 
-    private int scorePlayer1 = 0;
-    private int scorePlayer2 = 0;
+    [SerializeField] private List<Player> playerList = new List<Player>();
+
     [SerializeField] private int maxScore;
 
-    private void Start()
+    public void ChangeScore(int playerNumber, int value)
     {
-        scorePlayer1 = 0;
-        scorePlayer2 = 0;
-        UpdateTexts();
+        playerNumber--;
+        ChangeScoreOfSpeceficPlayer(playerNumber, value);
+        UpdateSpeceficTxtMesh(playerNumber);
+        if (playerList[playerNumber].GetScore() >= maxScore)
+            StartCoroutine(FinishGame(playerNumber));
     }
 
-    public void IncreaseScore(int index)
+    private void ChangeScoreOfSpeceficPlayer(int playerNumber, int value)
     {
-        switch (index) {
-            case 1:
-                IncreaseScoreP1();
-                break;
-            case 2:
-                IncreaseScoreP2();
-                break;
-            case 3:
-                break;
-            case 4:
-                break;
-            default:
-                UpdateTexts();
-                break;
+        playerList[playerNumber].ChangeScore(value);
+    }
+
+    private void UpdateSpeceficTxtMesh(int playerNumber)
+    {
+        TextMeshProUGUIs[playerNumber].SetText(playerList[playerNumber].GetScore().ToString()); 
+    }
+
+    public void UpdateAllTxtMesh()
+    {
+        for (int playerNumber = 1; playerNumber <= TextMeshProUGUIs.Count; playerNumber++)
+        {
+            TextMeshProUGUIs[playerNumber].SetText(playerList[playerNumber].GetScore().ToString());
         }
-        
-    }
-
-    private void IncreaseScoreP1()
-    {
-        scorePlayer1++;
-        scorePlayer1Text.SetText(scorePlayer1.ToString());
-        if (scorePlayer1 >= maxScore)
-            StartCoroutine(FinishGame(1));
     }
 
     IEnumerator FinishGame(int playerNumber)
     {
-        Debug.Log($"Player{playerNumber} Win!!");
+        Debug.Log($"Player {playerNumber} Win!!");
         yield return new WaitForSeconds(3);
         SceneManager.LoadScene(0);
     }
 
-    private void IncreaseScoreP2()
-    {
-        scorePlayer2++;
-        scorePlayer2Text.SetText(scorePlayer2.ToString());
-        if (scorePlayer2 >= maxScore)
-            StartCoroutine(FinishGame(2));
-    }
-
-    private void UpdateTexts()
-    {
-        scorePlayer1Text.SetText(scorePlayer1.ToString());
-        scorePlayer2Text.SetText(scorePlayer2.ToString());
-    }
 }

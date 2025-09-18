@@ -6,6 +6,8 @@ public class HitDetection : MonoBehaviour
     [SerializeField] private GameObject hitEffectPrefab;
 
     [SerializeField] private ScoreManager scoreManager;
+    
+    [SerializeField] private int scorePerPunch = 1;
 
     void Update()
     {
@@ -22,15 +24,16 @@ public class HitDetection : MonoBehaviour
                 Debug.Log("Squirrel hit!");
                 Squirrel s = hit.collider.gameObject.GetComponent<Squirrel>();
 
-                if (s != null && s.GetColor().ToUpper().Equals("BLUE"))
+                if (s != null && s.GetColor().ToUpper().Equals("BLUE") && !s.GetIsHitted())
                 {
                     s.GetHit();
-                    scoreManager.IncreaseScore(1);
+                    scoreManager.ChangeScore((int)PlayerColor.Color.BLUE, scorePerPunch);
+
                 }
-                else if (s != null && s.GetColor().ToUpper().Equals("RED"))
+                else if (s != null && s.GetColor().ToUpper().Equals("RED") && !s.GetIsHitted())
                 {
                     s.GetHit();
-                    scoreManager.IncreaseScore(2);
+                    scoreManager.ChangeScore((int)PlayerColor.Color.RED, scorePerPunch);
                 }
             }
         }
