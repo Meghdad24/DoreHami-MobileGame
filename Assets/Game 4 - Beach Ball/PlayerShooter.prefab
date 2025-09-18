@@ -246,7 +246,9 @@ GameObject:
   m_Component:
   - component: {fileID: 7060758871906347188}
   - component: {fileID: 4654822771163027090}
+  - component: {fileID: 1885660460004887605}
   - component: {fileID: 6971565842590318937}
+  - component: {fileID: 8953092261497451923}
   m_Layer: 0
   m_Name: PlayerShooter
   m_TagString: Untagged
@@ -286,16 +288,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98ed1a7f1eb457147be8347a49133101, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  shootAreaHandler: {fileID: 1885660460004887605}
   startOfVector: {fileID: 9042718810816207659}
   endOfVector: {fileID: 7152377087557041744}
   fireRate: 0.5
   shootButton: {fileID: 0}
-  canShooting: 1
   isShooting: 0
   bulletPrefab: {fileID: 17767268378910680, guid: 0aa1cd4a3b48ba944b6cad1eb1b4ed66, type: 3}
-  minRotation: 48.47
-  maxRotation: 131.3
+--- !u!114 &1885660460004887605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7804488639848120982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dba6d071a55f32d488e6e8e9babe7a5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
   CanObject: {fileID: 147099077401077182}
+  canShooting: 0
+  isShooting: 0
+  flip: 0
+  minRotation: 0
+  maxRotation: 180
 --- !u!114 &6971565842590318937
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -309,7 +326,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rotationSpeed: 100
-  rotationAxis: {x: 0, y: 0, z: 1}
+--- !u!114 &8953092261497451923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7804488639848120982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0964a7ab8785c9e45bbbefe76f48db54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerColor: 0
 --- !u!1 &7908665567808242818
 GameObject:
   m_ObjectHideFlags: 0
