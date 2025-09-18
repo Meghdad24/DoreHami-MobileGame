@@ -24,7 +24,7 @@ public class GameManager : MonoBehaviour
     {
         if (int.Parse(player1Score.text) >= 30 || int.Parse(player2Score.text) >= 30)
         {
-            SceneManager.LoadScene(1);
+            UnityEngine.SceneManagement.SceneManager.LoadScene(1);
         }
     }
 }

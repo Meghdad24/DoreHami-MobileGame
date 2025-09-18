@@ -44,7 +44,7 @@ public class ScoreManager : MonoBehaviour
     {
         Debug.Log($"Player {playerNumber} Win!!");
         yield return new WaitForSeconds(3);
-        SceneManager.LoadScene(0);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
     }
 
 }
