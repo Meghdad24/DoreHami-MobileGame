@@ -1,42 +1,18 @@
+using System.Collections;
+using System;
 using UnityEngine;
 
-public class RollerHandler : MonoBehaviour
+public abstract class RollerHandler : MonoBehaviour
 {
-    float timer = 0f;
-    public float moveSpeed = 2f;
-    public RectTransform cursorLine;
-    public float rollerWidth;
+    public abstract bool CheckInsideZone();
 
-    void Update()
+    public abstract IEnumerator CursorMover();
+
+    public void TryRollAction(Action onSuccess, Action onFail)
     {
-        timer += Time.deltaTime * moveSpeed;
-
-        // Non-linear speed with sin curve
-        float t = Mathf.PingPong(timer, 1f);
-        float eased = Mathf.SmoothStep(0, 1, Mathf.Sin(t * Mathf.PI)); // nonlinear movement
-
-        float position = Mathf.Lerp(-rollerWidth / 2f, rollerWidth / 2f, eased);
-        cursorLine.anchoredPosition = new Vector2(cursorLine.anchoredPosition.x, position);
-    }
-
-    public RectTransform successZone;
-
-    public bool CheckInsideZone()
-    {
-        float cursorY = cursorLine.anchoredPosition.y;
-        float down = successZone.anchoredPosition.y - successZone.sizeDelta.y / 2f;
-        float up = successZone.anchoredPosition.y + successZone.sizeDelta.y / 2f;
-
-        if (cursorY >= down && cursorY <= up)
-        {
-            Debug.Log("Success! +1 Point");
-            return true;
-        }
+        if (CheckInsideZone())
+            onSuccess?.Invoke();
         else
-        {
-            Debug.Log("Missed! -1 Point");
-            return false;
-        }
+            onFail?.Invoke();
     }
-
 }

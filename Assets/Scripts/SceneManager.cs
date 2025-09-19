@@ -27,4 +27,12 @@ public class SceneManager : MonoBehaviour
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene(4);
     }
+
+    public static void GameOver(GameObject gameOverPanel, PlayerColor.Color winnerColor)
+    {
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(true);
+        new WaitForSeconds(10);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+    }
 }

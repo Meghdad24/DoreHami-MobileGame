@@ -9,11 +9,13 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
     [SerializeField] private float rotationLimit = 40;
     [SerializeField] private float rotationSpeed = 15;
 
-    private bool clicked = false;
+
+    private bool isPressed = false;
+    private bool isClicked = false;
 
     void FixedUpdate()
     {
-        float targetRotate = clicked ? rotationLimit : 0f;
+        float targetRotate = isClicked ? rotationLimit : 0f;
 
         // Rotate the cube by converting the angles into a quaternion.
         Quaternion target = Quaternion.Euler(targetRotate, 0, 0);
@@ -24,16 +26,28 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
 
     public void OnPointerDown(PointerEventData pointerEventData)
     {
-        clicked = true;
+        isClicked = true;
+        isPressed = true;
     }
 
     public void OnPointerUp(PointerEventData pointerEventData)
     {
-        clicked = false;
+        isPressed = false;
     }
 
     public bool IsClicked()
     {
-        return clicked;
+        if (isClicked)
+        {
+            isClicked = false;
+            return true;
+        }
+
+        return false;
+    }
+
+    public bool IsHeld()
+    {
+        return isPressed;
     }
 }

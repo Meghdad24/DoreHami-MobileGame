@@ -1,65 +1,63 @@
-﻿using UnityEditor;
+﻿using System;
+using System.Collections;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class CircleRollerHandler : MonoBehaviour
+public class CircleRollerHandler : RollerHandler
 {
-    [Header("Cursor Settings")]
-    public RectTransform cursor; // The line that grows from center
-    public float minScale = 0.1f; // Minimum scale (at center)
-    public float maxScale = 1.0f; // Maximum scale (touching outer circle)
-    public float speed = 1.5f; // Speed of pulsing
+
+    [Header("Cursor Scaling Settings")]
+    [SerializeField] private RectTransform cursor; // The line that grows from center
+    [SerializeField] private float minScale = 0.1f; // Minimum scale (at center)
+    [SerializeField] private float maxScale = 1.0f; // Maximum scale (touching outer circle)
+    [SerializeField] private float speed = 1.5f; // Speed of pulsing
+    [SerializeField] private float currentScale;
 
     [Header("Success Zone Settings")]
-    public float successMinScale = 0.75f; // Minimum successful scale
-    public float successMaxScale = 0.85f; // Maximum successful scale
+    [SerializeField] private float successMinScale = 0.75f; // Minimum successful scale
+    [SerializeField] private float successMaxScale = 0.85f; // Maximum successful scale
 
-    [Header("Input Settings")]
-    public KeyCode inputKey = KeyCode.Space;
+    [SerializeField] private bool showGizmos = true;
 
-    private float t = 0f;
-    private bool expanding = true;
-
-    public bool showGizmos = true;
-
-    void Update()
+    private void Start()
     {
-        // Update t for interpolation
-        t += (expanding ? 1 : -1) * speed * Time.deltaTime;
+        StartCoroutine(CursorMover());
+    }
 
-        if (t >= 1f)
+    public override IEnumerator CursorMover()
+    {
+        float t = 0f;
+        float direction = 1f;
+
+        while (true)
         {
-            t = 1f;
-            expanding = false;
-        }
-        else if (t <= 0f)
-        {
-            t = 0f;
-            expanding = true;
-        }
+            t += direction * speed * Time.deltaTime;
 
-        // Calculate eased scale
-        float currentScale = Mathf.Lerp(minScale, maxScale, Mathf.SmoothStep(0f, 1f, t));
+            if (t > 1f || t < 0f)
+            {
+                direction *= -1;
+                t = Mathf.Clamp(t, 0f, 1f);
+            }
 
-        // Update cursor scale uniformly (maintaining circular proportion)
-        cursor.localScale = new Vector3(currentScale, currentScale, 1f);
+            currentScale = Mathf.SmoothStep(minScale, maxScale, t);
+            cursor.localScale = new Vector3(currentScale, currentScale, 1f);
 
-        // Input check
-        if (Input.GetKeyDown(inputKey))
-        {
-            CheckSuccess(currentScale);
+            yield return null;
         }
     }
 
-    void CheckSuccess(float currentScale)
+    public override bool CheckInsideZone()
     {
         if (currentScale >= successMinScale && currentScale <= successMaxScale)
         {
             Debug.Log("✔ Success! Inside the success zone");
+            return true;
         }
         else
         {
             Debug.Log("❌ Missed! Outside the success zone");
+            return false;
         }
     }
 
