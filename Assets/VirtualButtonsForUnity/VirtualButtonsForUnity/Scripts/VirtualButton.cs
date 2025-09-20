@@ -9,9 +9,8 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
     [SerializeField] private float rotationLimit = 40;
     [SerializeField] private float rotationSpeed = 15;
 
-
-    private bool isPressed = false;
     private bool isClicked = false;
+    private bool isPressed = false;
 
     void FixedUpdate()
     {
@@ -26,8 +25,8 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
 
     public void OnPointerDown(PointerEventData pointerEventData)
     {
-        isClicked = true;
         isPressed = true;
+        isClicked = true;
     }
 
     public void OnPointerUp(PointerEventData pointerEventData)
@@ -46,8 +45,4 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
         return false;
     }
 
-    public bool IsHeld()
-    {
-        return isPressed;
-    }
 }

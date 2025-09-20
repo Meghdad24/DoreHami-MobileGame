@@ -3,37 +3,43 @@ using UnityEngine;
 
 public class Squirrel : MonoBehaviour
 {
-    enum color
-    {
-        BLUE, RED
-    }
-
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Sprite normalSprite;
     [SerializeField] private Sprite getHitSprite;
+    [SerializeField] private PlayerColor.Color playerColor;
+    [SerializeField] private Animator animator;
 
-    [SerializeField] private color playerColor;
-
-    private bool isHiited = false;
+    private bool isHit = false;
 
     private void Awake()
     {
-        spriteRenderer.sprite = normalSprite;
+        if (spriteRenderer != null) spriteRenderer.sprite = normalSprite;
     }
 
-    public string GetColor()
+    public PlayerColor.Color Color => playerColor;
+
+    public bool GetIsHitted() => isHit;
+
+    public void GetHit() => Hit();
+
+    public void Hit()
     {
-        return playerColor.ToString();
+        Debug.Log($"Hit Method {playerColor}");
+        if (isHit) return;
+        if (spriteRenderer != null && getHitSprite != null)
+            spriteRenderer.sprite = getHitSprite;
+        isHit = true;
     }
 
-    public void GetHit()
+    public void PassAway()
     {
-        spriteRenderer.sprite = getHitSprite;
-        isHiited = true;
+        StartCoroutine(DespawnAfter(0.3f));
     }
 
-    public bool GetIsHitted()
+    public IEnumerator DespawnAfter(float delay)
     {
-        return isHiited; 
+        if (animator != null) animator.SetBool("despawn", true);
+        yield return new WaitForSeconds(delay);
+        Destroy(gameObject);
     }
 }

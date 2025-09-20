@@ -1,16 +1,15 @@
 using System.Collections;
+using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
 public class SquirrelSpawner : MonoBehaviour
 {
-    [SerializeField] private float redSpawnDelay = 3f;
-    [SerializeField] private float blueSpawnDelay = 5f;
-    [SerializeField] private float redLifeTime = 3f;
-    [SerializeField] private float blueLifeTime = 3f;
-
-    [SerializeField] private GameObject redSquirrel;
-    [SerializeField] private GameObject blueSquirrel;
+    [SerializeField] private List<GameObject> molePrefabs = new List<GameObject>();
+    [SerializeField] private List<float> spawnDelaysList = new List<float>();
+    [SerializeField] private List<float> lifeTimesList = new List<float>();
+    
+    [SerializeField] private SpawnEffects spawnEffects;
 
     private GameObject[] spawnerPoints;
 
@@ -24,8 +23,10 @@ public class SquirrelSpawner : MonoBehaviour
             return;
         }
 
-        StartCoroutine(SpawnCycleSquirrels(redSquirrel, redSpawnDelay, redLifeTime));
-        StartCoroutine(SpawnCycleSquirrels(blueSquirrel, blueSpawnDelay, blueLifeTime));
+        for (int i = 0; i < molePrefabs.Count; i++)
+        {
+            StartCoroutine(SpawnCycleSquirrels(molePrefabs[i], spawnDelaysList[i], lifeTimesList[i]));
+        }
     }
 
     IEnumerator SpawnCycleSquirrels(GameObject prefabSquirrel, float spawnDelay, float lifeTime)
@@ -37,6 +38,8 @@ public class SquirrelSpawner : MonoBehaviour
             yield return new WaitForSeconds(spawnDelay);
 
             SpawnSquirrel(prefabSquirrel, out spawnedSquirrel, out spawnPoint);
+
+            StartCoroutine(spawnEffects.SpawnEffect((Vector2)spawnPoint.transform.position));
 
             if (spawnedSquirrel != null && spawnPoint != null)
             {
@@ -82,7 +85,8 @@ public class SquirrelSpawner : MonoBehaviour
 
     private void DespawnSquirrel(GameObject squirrel, SpawnPoint point)
     {
-        Destroy(squirrel);
+        StartCoroutine(spawnEffects.SpawnEffect((Vector2)point.transform.position));
+        squirrel.GetComponent<Squirrel>().PassAway();
         point.SetOccupied(false);
     }
 
