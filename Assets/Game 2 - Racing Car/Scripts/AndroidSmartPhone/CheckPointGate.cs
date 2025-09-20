@@ -9,7 +9,7 @@ public class CheckPointGate : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("PenguinPlayer"))
+        if (other.CompareTag("Player"))
         {
             lapManager = other.gameObject.GetComponent<LapManager>();
             Debug.Log($"Entered player to CP {checkpointNumber}!");

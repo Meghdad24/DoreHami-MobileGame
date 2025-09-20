@@ -4,14 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class LapManager : MonoBehaviour
 {
-    public enum Player
-    {
-        P1, P2, P3, P4
-    }
-
-
-    public int totalLaps = 3;
-    public Player playerNumber;
+    [SerializeField] private int totalLaps = 3;
+    [SerializeField] private PlayerColor.Color playerColor;
     private int currentLap = 0;
     private int nextCheckpoint = 1;
     [SerializeField] private TextMeshProUGUI lapScore;
@@ -30,11 +24,11 @@ public class LapManager : MonoBehaviour
                 currentLap++;
                 lapScore.SetText(currentLap.ToString());
                 nextCheckpoint = 1;
-                Debug.Log("Lap " + currentLap + $" completed for player {playerNumber}.");
+                Debug.Log("Lap " + currentLap + $" completed for player {playerColor}.");
 
                 if (currentLap >= totalLaps)
                 {
-                    Debug.Log($"PenguinPlayer {playerNumber} Win!!");
+                    Debug.Log($"Player {playerColor} Win!!");
                     Invoke("BackToMenu", 1f);
                 }
             }

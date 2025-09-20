@@ -36,6 +36,20 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &-8914675638690267953
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 3da7f067457978b4e98d1718e5b86a60
+  m_EffectName: Attenuation
+  m_MixLevel: 070b48fb8af34e649a7b121538a135e2
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!243 &-8044335178130976517
 AudioMixerGroupController:
   m_ObjectHideFlags: 0
@@ -45,7 +59,10 @@ AudioMixerGroupController:
   m_Name: CarEngine
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: af98081ecd0520d4caf0cb27a59a70aa
-  m_Children: []
+  m_Children:
+  - {fileID: 1213524012619085090}
+  - {fileID: -7825739508571909821}
+  - {fileID: -610618175803115496}
   m_Volume: 16de9fce24898af41a06e8e0dad4a07c
   m_Pitch: 80869716dcb757844b0ca37a2525536d
   m_Send: 00000000000000000000000000000000
@@ -53,6 +70,25 @@ AudioMixerGroupController:
   - {fileID: 6652144616788698522}
   - {fileID: 5981847123848201811}
   - {fileID: -3761494317176444096}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!243 &-7825739508571909821
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CarRed
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: ce299c02b7f4a1049b75da46038bc512
+  m_Children: []
+  m_Volume: 38f4a06e7c7899a4eaa512e6d354af37
+  m_Pitch: f4a9dbdce6a79a94190155026619b61d
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -8914675638690267953}
   m_UserColorIndex: 0
   m_Mute: 0
   m_Solo: 0
@@ -161,6 +197,39 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!244 &-1904991083497840952
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 250fd115f9b955441b3e8438f54e8303
+  m_EffectName: Attenuation
+  m_MixLevel: d9afabbaa0417924e94ea47429164997
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &-610618175803115496
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CarYellow
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 84b50d84eafda7343bc3ab10dc52cfd9
+  m_Children: []
+  m_Volume: 33c30684d3b18ad428f303d9f9ffe5a0
+  m_Pitch: 23efbbdc406c68946948ec568bae6999
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 1847770262495756055}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!241 &24100000
 AudioMixerController:
   m_ObjectHideFlags: 0
@@ -185,6 +254,9 @@ AudioMixerController:
     - 549ed6169a7980b419a5ad263a4ae2ed
     - c1df3a8b94b94a04f917bdc94057a2d2
     - 77ffa093d2128f542aabd717241287f3
+    - edd5fe8a65d0ecb4983bd075a6302b26
+    - ce299c02b7f4a1049b75da46038bc512
+    - 84b50d84eafda7343bc3ab10dc52cfd9
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -235,19 +307,58 @@ AudioMixerSnapshotController:
     1527c7719c7e6ba43abe427d97b29bc1: 79
     b2803742d0f860543b655410d32e0e70: 2.2
     136e55b25cab6504bb5a1e302d1c7a16: 0.79300004
-    e191a1c3fd8d71540adcb3279a1066a8: 0.759
-    93b758f478500074ebfdb40ea0f20ab7: -16.03595
+    e191a1c3fd8d71540adcb3279a1066a8: 0.6
+    219a6914644d9e04892366296ea5ad14: 0.148
+    93b758f478500074ebfdb40ea0f20ab7: -0.11417855
     420f9525fc5b11142a2027b6133c61ec: 13.6
+    2b0b17353bcf6ce4a8188f2328b664e0: 0.8
+    80869716dcb757844b0ca37a2525536d: 1
     9f1afbb78ce4d7848a41314654e0dec1: 0
-    97d1cc08d4a8b844e9dd442aaf7266a7: 0.266
-    fe8dcf489ea1266449503873ef8239a8: -2.6324453
+    97d1cc08d4a8b844e9dd442aaf7266a7: 0.85300004
+    fe8dcf489ea1266449503873ef8239a8: 0
     2abad7e8dc64f1748a8f0514e1532b03: 0.205
     d89c5de8135466d4796008eb09d51ed6: 0
     80328049e3bbef1479ea5fbbc08d944b: 0.45
+    34621c69bf588c349bbfe45fb15e168e: 0.662
     1cd0bf6afaaafea4d88466685c74519e: 0.15100001
     58add57dfb95e3748b5259aaaff49296: 171
-    16de9fce24898af41a06e8e0dad4a07c: -0.0019277204
+    38f4a06e7c7899a4eaa512e6d354af37: 0.028544791
+    16de9fce24898af41a06e8e0dad4a07c: -0.18620092
+    43318dcf963406641979dc45d5e3a8f5: 0.1
   m_TransitionOverrides: {}
+--- !u!243 &1213524012619085090
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CarBlue
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: edd5fe8a65d0ecb4983bd075a6302b26
+  m_Children: []
+  m_Volume: ebf2b82e5879fa74f8952feeda0bdb06
+  m_Pitch: 253f1d590df5baa4d896a3e66defd850
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -1904991083497840952}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &1847770262495756055
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: b247579bc88c6c94ca53a50c5f48d074
+  m_EffectName: Attenuation
+  m_MixLevel: e8f65862eccd3a442bb489bb896e170f
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!243 &4811671625363517079
 AudioMixerGroupController:
   m_ObjectHideFlags: 0

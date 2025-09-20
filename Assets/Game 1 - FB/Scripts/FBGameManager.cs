@@ -22,7 +22,7 @@ public class FBGameManager : MonoBehaviour
 
     private void Update()
     {
-        if (int.Parse(player1Score.text) >= 30 || int.Parse(player2Score.text) >= 30)
+        if (int.Parse(player1Score.text) >= 15 || int.Parse(player2Score.text) >= 15)
         {
             UnityEngine.SceneManagement.SceneManager.LoadScene(1);
         }
