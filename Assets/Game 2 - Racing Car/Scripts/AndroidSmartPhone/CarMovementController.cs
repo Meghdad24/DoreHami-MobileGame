@@ -1,12 +1,11 @@
-// Changes for CarMovementController.cs
 using UnityEngine;
 
 public class CarMovementController : MonoBehaviour
 {
-    public float forwardAcceleration = 5f;
-    public float steerSpeed = 10f;
-    public float maxSpeed = 10f;
-    public float driftFactor = 0.95f;
+    [SerializeField] private float forwardAcceleration = 5f;
+    [SerializeField] private float steerSpeed = 10f;
+    [SerializeField] private float maxSpeed = 10f;
+    [SerializeField] private float driftFactor = 0.95f;
 
     private Rigidbody2D rb;
 
@@ -20,7 +19,6 @@ public class CarMovementController : MonoBehaviour
         Vector2 directionOfJoystick = input.normalized;
         float magnitudeOfJoystick = input.magnitude;
 
-        // Call the movement methods directly from here
         ApplyForwardForce(magnitudeOfJoystick);
         ApplySteeringForce(directionOfJoystick, magnitudeOfJoystick);
         ApplyDrift();
@@ -30,7 +28,7 @@ public class CarMovementController : MonoBehaviour
     private void ApplyForwardForce(float magnitudeOfJoystick)
     {
         Vector2 forwardVector = transform.up;
-        rb.AddForce(forwardVector * forwardAcceleration * magnitudeOfJoystick);
+        rb.AddForce(forwardVector * forwardAcceleration * magnitudeOfJoystick * Time.fixedDeltaTime);
     }
 
     private void ApplySteeringForce(Vector2 directionOfJoystick, float magnitudeOfJoystick)
@@ -60,4 +58,5 @@ public class CarMovementController : MonoBehaviour
     }
 
     public float GetSpeed() { return rb.linearVelocity.magnitude; }
+    public float GetMaxSpeed() { return maxSpeed; }
 }

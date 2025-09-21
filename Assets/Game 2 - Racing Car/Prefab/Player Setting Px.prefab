@@ -25,8 +25,8 @@ RectTransform:
   m_GameObject: {fileID: 3052348130395245014}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3121548054202544614}
   - {fileID: 8821657245760654659}
@@ -153,6 +153,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fixed Joystick P1
       objectReference: {fileID: 0}
+    - target: {fileID: 2929252285020697096, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929252285020697096, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929252285020697096, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2929252285020697096, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2929252285020698103, guid: aaa2c939c0359ac4dbce3f49e8b90252, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -193,7 +209,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 666387777853114563, guid: 5f119b2464efac944a4c5bc6ae2fc2b0, type: 3}
       propertyPath: m_Color.a
-      value: 1
+      value: 0.7882353
       objectReference: {fileID: 0}
     - target: {fileID: 666387777853114563, guid: 5f119b2464efac944a4c5bc6ae2fc2b0, type: 3}
       propertyPath: m_Color.b

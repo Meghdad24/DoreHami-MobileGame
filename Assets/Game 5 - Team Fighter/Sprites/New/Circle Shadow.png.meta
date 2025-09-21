@@ -1,0 +1,2755 @@
+fileFormatVersion: 2
+guid: ab95b930205c45a47bb111cf89264014
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1423891529676664000
+    second: Circle Shadow_0
+  - first:
+      213: 3827782830101124955
+    second: Circle Shadow_1
+  - first:
+      213: 1674145337054774989
+    second: Circle Shadow_2
+  - first:
+      213: 837619955184544478
+    second: Circle Shadow_3
+  - first:
+      213: -1462262437370592495
+    second: Circle Shadow_4
+  - first:
+      213: 4335041866852955854
+    second: Circle Shadow_5
+  - first:
+      213: -7634133044063358385
+    second: Circle Shadow_6
+  - first:
+      213: 3698485837627687891
+    second: Circle Shadow_7
+  - first:
+      213: -2215719651749171932
+    second: Circle Shadow_8
+  - first:
+      213: -2189327080776010170
+    second: Circle Shadow_9
+  - first:
+      213: 6277214777719571672
+    second: Circle Shadow_10
+  - first:
+      213: 51100655137631569
+    second: Circle Shadow_11
+  - first:
+      213: -4972017153606204646
+    second: Circle Shadow_12
+  - first:
+      213: 4118105982015272284
+    second: Circle Shadow_13
+  - first:
+      213: -464702783303240175
+    second: Circle Shadow_14
+  - first:
+      213: -6062327722313444192
+    second: Circle Shadow_15
+  - first:
+      213: 2131150050474352510
+    second: Circle Shadow_16
+  - first:
+      213: -993423974436893013
+    second: Circle Shadow_17
+  - first:
+      213: -6026187994498898638
+    second: Circle Shadow_18
+  - first:
+      213: -8882467008851827602
+    second: Circle Shadow_19
+  - first:
+      213: 5154985162530949519
+    second: Circle Shadow_20
+  - first:
+      213: -4829845428512963034
+    second: Circle Shadow_21
+  - first:
+      213: 4985083022878214676
+    second: Circle Shadow_22
+  - first:
+      213: -3041581360103463077
+    second: Circle Shadow_23
+  - first:
+      213: -3140045226081008705
+    second: Circle Shadow_24
+  - first:
+      213: 6156526419250123053
+    second: Circle Shadow_25
+  - first:
+      213: 2744641135804975129
+    second: Circle Shadow_26
+  - first:
+      213: 543278864541199943
+    second: Circle Shadow_27
+  - first:
+      213: 6530925336809048730
+    second: Circle Shadow_28
+  - first:
+      213: -5835414673533481390
+    second: Circle Shadow_29
+  - first:
+      213: -177912505635293084
+    second: Circle Shadow_30
+  - first:
+      213: 7732355479348572516
+    second: Circle Shadow_31
+  - first:
+      213: 7160038038780072603
+    second: Circle Shadow_32
+  - first:
+      213: -8449835417340076375
+    second: Circle Shadow_33
+  - first:
+      213: 6409773687528827437
+    second: Circle Shadow_34
+  - first:
+      213: -2913543514739085698
+    second: Circle Shadow_35
+  - first:
+      213: 7653996656135794084
+    second: Circle Shadow_36
+  - first:
+      213: -8604730450875386378
+    second: Circle Shadow_37
+  - first:
+      213: -5583803444941150877
+    second: Circle Shadow_38
+  - first:
+      213: -1318120637529569180
+    second: Circle Shadow_39
+  - first:
+      213: 4844258191088313115
+    second: Circle Shadow_40
+  - first:
+      213: -4060086206057867939
+    second: Circle Shadow_41
+  - first:
+      213: -4430472363555365489
+    second: Circle Shadow_42
+  - first:
+      213: -1647479526728950083
+    second: Circle Shadow_43
+  - first:
+      213: -3552795170427710062
+    second: Circle Shadow_44
+  - first:
+      213: 5004662370033155098
+    second: Circle Shadow_45
+  - first:
+      213: -231198161633496742
+    second: Circle Shadow_46
+  - first:
+      213: -2920937965852612590
+    second: Circle Shadow_47
+  - first:
+      213: -1524653248033207031
+    second: Circle Shadow_48
+  - first:
+      213: -8146983931873378375
+    second: Circle Shadow_49
+  - first:
+      213: -7203681163182391273
+    second: Circle Shadow_50
+  - first:
+      213: 7455211233417128419
+    second: Circle Shadow_51
+  - first:
+      213: 706268530837154767
+    second: Circle Shadow_52
+  - first:
+      213: -767787162389798045
+    second: Circle Shadow_53
+  - first:
+      213: -8918586971690468521
+    second: Circle Shadow_54
+  - first:
+      213: -3626079959940767456
+    second: Circle Shadow_55
+  - first:
+      213: -1797708608865859616
+    second: Circle Shadow_56
+  - first:
+      213: 4672463959210328200
+    second: Circle Shadow_57
+  - first:
+      213: -1225841341707368269
+    second: Circle Shadow_58
+  - first:
+      213: 5618210106653936899
+    second: Circle Shadow_59
+  - first:
+      213: 1825886971987122858
+    second: Circle Shadow_60
+  - first:
+      213: 5913279558575310420
+    second: Circle Shadow_61
+  - first:
+      213: -830098431517490523
+    second: Circle Shadow_62
+  - first:
+      213: 3296602537766486311
+    second: Circle Shadow_63
+  - first:
+      213: 8124612586314356480
+    second: Circle Shadow_64
+  - first:
+      213: 8173874188547249694
+    second: Circle Shadow_65
+  - first:
+      213: 4057914059276022472
+    second: Circle Shadow_66
+  - first:
+      213: 730211952358012643
+    second: Circle Shadow_67
+  - first:
+      213: 1993611602112261918
+    second: Circle Shadow_68
+  - first:
+      213: 30080305485977703
+    second: Circle Shadow_69
+  - first:
+      213: -2115265267955429773
+    second: Circle Shadow_70
+  - first:
+      213: -5605468512616495081
+    second: Circle Shadow_71
+  - first:
+      213: 1179553496344373386
+    second: Circle Shadow_72
+  - first:
+      213: 6070375169398018638
+    second: Circle Shadow_73
+  - first:
+      213: -211040987020153328
+    second: Circle Shadow_74
+  - first:
+      213: 2698513429705754965
+    second: Circle Shadow_75
+  - first:
+      213: 4466683756518117990
+    second: Circle Shadow_76
+  - first:
+      213: -355550358009079157
+    second: Circle Shadow_77
+  - first:
+      213: 4686555744694264056
+    second: Circle Shadow_78
+  - first:
+      213: -1437792284205376213
+    second: Circle Shadow_79
+  - first:
+      213: -6670303523298556680
+    second: Circle Shadow_80
+  - first:
+      213: 5199958610899092948
+    second: Circle Shadow_81
+  - first:
+      213: -4979279630822291267
+    second: Circle Shadow_82
+  - first:
+      213: 7945568990426933699
+    second: Circle Shadow_83
+  - first:
+      213: -1169837782343167544
+    second: Circle Shadow_84
+  - first:
+      213: -5525837125548300104
+    second: Circle Shadow_85
+  - first:
+      213: 3901161815791821485
+    second: Circle Shadow_86
+  - first:
+      213: -8958557832344837892
+    second: Circle Shadow_87
+  - first:
+      213: -2639423696872286400
+    second: Circle Shadow_88
+  - first:
+      213: 8022046199720569191
+    second: Circle Shadow_89
+  - first:
+      213: 8243055401366545425
+    second: Circle Shadow_90
+  - first:
+      213: 1421091403474559075
+    second: Circle Shadow_91
+  - first:
+      213: -1760844272743533311
+    second: Circle Shadow_92
+  - first:
+      213: 4394970263356713446
+    second: Circle Shadow_93
+  - first:
+      213: -6416041428652945923
+    second: Circle Shadow_94
+  - first:
+      213: 1090877917046268474
+    second: Circle Shadow_95
+  - first:
+      213: 188562216617564969
+    second: Circle Shadow_96
+  - first:
+      213: 5753532499230347918
+    second: Circle Shadow_97
+  - first:
+      213: -591661903594825532
+    second: Circle Shadow_98
+  - first:
+      213: -6957241552346141718
+    second: Circle Shadow_99
+  - first:
+      213: 7395446812882328889
+    second: Circle Shadow_100
+  - first:
+      213: 7453087207451973262
+    second: Circle Shadow_101
+  - first:
+      213: 1998431048766085545
+    second: Circle Shadow_102
+  - first:
+      213: 6795405243257498813
+    second: Circle Shadow_103
+  - first:
+      213: 6018189959841184952
+    second: Circle Shadow_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Circle Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 3575
+        height: 3505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0435fe6a2325d3ce0800000000000000
+      internalID: -1423891529676664000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 3480
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57548914340f1530800000000000000
+      internalID: 3827782830101124955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 3465
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6c6856052cb3710800000000000000
+      internalID: 1674145337054774989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 3488
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaad8d49e2df9b00800000000000000
+      internalID: 837619955184544478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 3479
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11301248f0005bbe0800000000000000
+      internalID: -1462262437370592495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3480
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec677302c99292c30800000000000000
+      internalID: 4335041866852955854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 3480
+        width: 51
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42388c917c1e0690800000000000000
+      internalID: -7634133044063358385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 3469
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d38c9e1649a35330800000000000000
+      internalID: 3698485837627687891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 3476
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d63a357be2041e0800000000000000
+      internalID: -2215719651749171932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 3471
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646f33d9e92fd91e0800000000000000
+      internalID: -2189327080776010170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 3470
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4cecc05952d1750800000000000000
+      internalID: 6277214777719571672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 3461
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15da44d66cb85b000800000000000000
+      internalID: 51100655137631569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_12
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 3474
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13472eddb8dffab0800000000000000
+      internalID: -4972017153606204646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_13
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 3474
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c557e6d6293762930800000000000000
+      internalID: 4118105982015272284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_14
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 3470
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116331bd74b0d89f0800000000000000
+      internalID: -464702783303240175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_15
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 3471
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4118f5e094edba0800000000000000
+      internalID: -6062327722313444192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_16
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 3467
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f5499fdad539d10800000000000000
+      internalID: 2131150050474352510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_17
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 3471
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae055c9826a632f0800000000000000
+      internalID: -993423974436893013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_18
+      rect:
+        serializedVersion: 2
+        x: 2145
+        y: 3471
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2356b2672fdae5ca0800000000000000
+      internalID: -6026187994498898638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_19
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 3468
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64a24811532bb480800000000000000
+      internalID: -8882467008851827602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_20
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 3463
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89011b61bf2a8740800000000000000
+      internalID: 5154985162530949519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_21
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 3466
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626c0712c21f8fcb0800000000000000
+      internalID: -4829845428512963034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_22
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 3469
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a8c72e8929e2540800000000000000
+      internalID: 4985083022878214676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_23
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 3468
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5765933ed12ac5d0800000000000000
+      internalID: -3041581360103463077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_24
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 3467
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3c7c8e0815c64d0800000000000000
+      internalID: -3140045226081008705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_25
+      rect:
+        serializedVersion: 2
+        x: 2165
+        y: 3464
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2116bdd820607550800000000000000
+      internalID: 6156526419250123053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_26
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 3465
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918849f329ce61620800000000000000
+      internalID: 2744641135804975129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_27
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 3467
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ea4f6bf3d1a8700800000000000000
+      internalID: 543278864541199943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_28
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1945
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a0a13ddf182aa50800000000000000
+      internalID: 6530925336809048730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_29
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1932
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e4fe29541740fa0800000000000000
+      internalID: -5835414673533481390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_30
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1921
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468328cc48de78df0800000000000000
+      internalID: -177912505635293084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_31
+      rect:
+        serializedVersion: 2
+        x: 3759
+        y: 1917
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461fd973758de4b60800000000000000
+      internalID: 7732355479348572516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_32
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1874
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9255c729a09d5360800000000000000
+      internalID: 7160038038780072603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_33
+      rect:
+        serializedVersion: 2
+        x: 3761
+        y: 1862
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae1ee205772cba80800000000000000
+      internalID: -8449835417340076375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_34
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 1864
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a2dc7553714f850800000000000000
+      internalID: 6409773687528827437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_35
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1831
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e65562c930197d0800000000000000
+      internalID: -2913543514739085698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_36
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1840
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad6009f765783a60800000000000000
+      internalID: 7653996656135794084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_37
+      rect:
+        serializedVersion: 2
+        x: 3763
+        y: 1845
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5f597ae3bd59880800000000000000
+      internalID: -8604730450875386378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_38
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1826
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3652ea0e9585282b0800000000000000
+      internalID: -5583803444941150877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_39
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1814
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46840fc834815bde0800000000000000
+      internalID: -1318120637529569180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_40
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1806
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b136818a8234a3340800000000000000
+      internalID: 4844258191088313115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_41
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1803
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55157a5b1da7a7c0800000000000000
+      internalID: -4060086206057867939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_42
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1801
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dd817ebdcc382c0800000000000000
+      internalID: -4430472363555365489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_43
+      rect:
+        serializedVersion: 2
+        x: 3763
+        y: 1800
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe9792691af229e0800000000000000
+      internalID: -1647479526728950083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_44
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 1781
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295dee2bd9fe1bec0800000000000000
+      internalID: -3552795170427710062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_45
+      rect:
+        serializedVersion: 2
+        x: 3772
+        y: 1784
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c3792e8e1247540800000000000000
+      internalID: 5004662370033155098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_46
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1764
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51bc173f7e9accf0800000000000000
+      internalID: -231198161633496742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_47
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 1756
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2182766556eb677d0800000000000000
+      internalID: -2920937965852612590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_48
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 1770
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dc559e2f757dae0800000000000000
+      internalID: -1524653248033207031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_49
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1759
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf3fdd474910fe80800000000000000
+      internalID: -8146983931873378375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_50
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1750
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71047591622670c90800000000000000
+      internalID: -7203681163182391273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_51
+      rect:
+        serializedVersion: 2
+        x: 3765
+        y: 1755
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9645d0e1b367760800000000000000
+      internalID: 7455211233417128419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_52
+      rect:
+        serializedVersion: 2
+        x: 3787
+        y: 1760
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbe590ac7b2dc900800000000000000
+      internalID: 706268530837154767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_53
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 1739
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363a6aac4a54855f0800000000000000
+      internalID: -767787162389798045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_54
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 1735
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b76f5e660da3480800000000000000
+      internalID: -8918586971690468521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_55
+      rect:
+        serializedVersion: 2
+        x: 3763
+        y: 1730
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021619cfc739dadc0800000000000000
+      internalID: -3626079959940767456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_56
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1723
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e783ee7b814d07e0800000000000000
+      internalID: -1797708608865859616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_57
+      rect:
+        serializedVersion: 2
+        x: 3761
+        y: 1721
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8800c82173de7d040800000000000000
+      internalID: 4672463959210328200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_58
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1709
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b84b846bcfecfee0800000000000000
+      internalID: -1225841341707368269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_59
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1712
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d0e905354e7fd40800000000000000
+      internalID: 5618210106653936899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_60
+      rect:
+        serializedVersion: 2
+        x: 3772
+        y: 1705
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa5e4de68ad65910800000000000000
+      internalID: 1825886971987122858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_61
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1698
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456c57abd60301250800000000000000
+      internalID: 5913279558575310420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_62
+      rect:
+        serializedVersion: 2
+        x: 3763
+        y: 1696
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a28ac4efd5ea74f0800000000000000
+      internalID: -830098431517490523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_63
+      rect:
+        serializedVersion: 2
+        x: 3778
+        y: 1694
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721093dba82efbd20800000000000000
+      internalID: 3296602537766486311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_64
+      rect:
+        serializedVersion: 2
+        x: 3765
+        y: 1686
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0075fe8e91c60c070800000000000000
+      internalID: 8124612586314356480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_65
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1668
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16d717744f6f6170800000000000000
+      internalID: 8173874188547249694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_66
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 1676
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f530565b905830800000000000000
+      internalID: 4057914059276022472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_67
+      rect:
+        serializedVersion: 2
+        x: 3786
+        y: 1674
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e63b0fd6eb322a00800000000000000
+      internalID: 730211952358012643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_68
+      rect:
+        serializedVersion: 2
+        x: 3764
+        y: 1666
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1faff3803bbaab10800000000000000
+      internalID: 1993611602112261918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_69
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1656
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7681a33e0edda6000800000000000000
+      internalID: 30080305485977703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_70
+      rect:
+        serializedVersion: 2
+        x: 3770
+        y: 1650
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e8bc9227115a2e0800000000000000
+      internalID: -2115265267955429773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_71
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1646
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7184bd936106532b0800000000000000
+      internalID: -5605468512616495081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_72
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1642
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a882d27c7ad9e5010800000000000000
+      internalID: 1179553496344373386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_73
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 1629
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e421259ed0e4e3450800000000000000
+      internalID: 6070375169398018638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_74
+      rect:
+        serializedVersion: 2
+        x: 3759
+        y: 1623
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ead97275b321df0800000000000000
+      internalID: -211040987020153328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_75
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1610
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5598b3fbaab037520800000000000000
+      internalID: 2698513429705754965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_76
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66215470639dcfd30800000000000000
+      internalID: 4466683756518117990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_77
+      rect:
+        serializedVersion: 2
+        x: 3761
+        y: 1613
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a1b1b45d4d01bf0800000000000000
+      internalID: -355550358009079157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_78
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1595
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0619e8e9df90140800000000000000
+      internalID: 4686555744694264056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_79
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1592
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d1427098feb0ce0800000000000000
+      internalID: -1437792284205376213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_80
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1585
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4c0cd49425e63a0800000000000000
+      internalID: -6670303523298556680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_81
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1581
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5cf595ec6f92840800000000000000
+      internalID: 5199958610899092948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_82
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1586
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8cf7f9e8b06eab0800000000000000
+      internalID: -4979279630822291267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_83
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1547
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9a1cc36e4544e60800000000000000
+      internalID: 7945568990426933699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_84
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1539
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1da9a2cb6e3cfe0800000000000000
+      internalID: -1169837782343167544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_85
+      rect:
+        serializedVersion: 2
+        x: 3762
+        y: 1517
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8270559684053b0800000000000000
+      internalID: -5525837125548300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_86
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2e6919006b32630800000000000000
+      internalID: 3901161815791821485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_87
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 17
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0ea4fad1fcca380800000000000000
+      internalID: -8958557832344837892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_88
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 21
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047dd28c122ee5bd0800000000000000
+      internalID: -2639423696872286400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_89
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 16
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769ed1a1488045f60800000000000000
+      internalID: 8022046199720569191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_90
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 22
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1146156c637356270800000000000000
+      internalID: 8243055401366545425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_91
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 16
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36066792a1bb8b310800000000000000
+      internalID: 1421091403474559075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_92
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 22
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105375a96793097e0800000000000000
+      internalID: -1760844272743533311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_93
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 12
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e928c14b221efc30800000000000000
+      internalID: 4394970263356713446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_94
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 18
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd83f47054a5f6a0800000000000000
+      internalID: -6416041428652945923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_95
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 20
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a326cd29fa3932f00800000000000000
+      internalID: 1090877917046268474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_96
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bdc834658ed9200800000000000000
+      internalID: 188562216617564969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_97
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 12
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e825a441357a8df40800000000000000
+      internalID: 5753532499230347918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_98
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 12
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8591922aef9c7f0800000000000000
+      internalID: -591661903594825532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_99
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 15
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb22df4ba9e27f90800000000000000
+      internalID: -6957241552346141718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_100
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d552d81b7e1a660800000000000000
+      internalID: 7395446812882328889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_101
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86de28b35fae6760800000000000000
+      internalID: 7453087207451973262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_102
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 3
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a950d1637adbbb10800000000000000
+      internalID: 1998431048766085545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_103
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbca03da0112e4e50800000000000000
+      internalID: 6795405243257498813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Circle Shadow_104
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcf72bf1e7e48350800000000000000
+      internalID: 6018189959841184952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

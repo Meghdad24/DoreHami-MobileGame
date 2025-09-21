@@ -6,9 +6,8 @@ public class CarEngineSound : MonoBehaviour
     [SerializeField] private CarMovementController carMovementController;
 
     [Header("Car Settings")]
-    [SerializeField] private float minSpeed = 0f;      
-    [SerializeField] private float maxSpeed = 200f;    
-
+    private float minSpeed = 0f;      
+    
     [Header("Sound Settings")]
     [SerializeField] private float minPitch = 0.8f;     
     [SerializeField] private float maxPitch = 2.0f;     
@@ -35,7 +34,7 @@ public class CarEngineSound : MonoBehaviour
 
     public void UpdateEngineSound()
     {
-        float t = Mathf.InverseLerp(minSpeed, maxSpeed, carMovementController.GetSpeed());
+        float t = Mathf.InverseLerp(minSpeed, carMovementController.GetMaxSpeed(), carMovementController.GetSpeed());
 
         engineAudio.pitch = Mathf.Lerp(minPitch, maxPitch, t);
         engineAudio.volume = Mathf.Lerp(minVolume, maxVolume, t);

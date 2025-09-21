@@ -9,19 +9,19 @@ public class HitEffects : MonoBehaviour
 
     private void Start()
     {
-        if (InputManager.Instance != null)
+        if (InputManagerWM.Instance != null)
         {
-            InputManager.Instance.OnTap += OnTap;
-            InputManager.Instance.OnHit += OnHit;
+            InputManagerWM.Instance.OnTap += OnTap;
+            InputManagerWM.Instance.OnHit += OnHit;
         }
     }
 
     private void OnDisable()
     {
-        if (InputManager.Instance != null)
+        if (InputManagerWM.Instance != null)
         {
-            InputManager.Instance.OnTap -= OnTap;
-            InputManager.Instance.OnHit -= OnHit;
+            InputManagerWM.Instance.OnTap -= OnTap;
+            InputManagerWM.Instance.OnHit -= OnHit;
         }
     }
 

@@ -7,14 +7,14 @@ public class HitDetection : MonoBehaviour
 
     private void Start()
     {
-        if (InputManager.Instance != null)
-            InputManager.Instance.OnHit += HandleHit;
+        if (InputManagerWM.Instance != null)
+            InputManagerWM.Instance.OnHit += HandleHit;
     }
 
     private void OnDisable()
     {
-        if (InputManager.Instance != null)
-            InputManager.Instance.OnHit -= HandleHit;
+        if (InputManagerWM.Instance != null)
+            InputManagerWM.Instance.OnHit -= HandleHit;
     }
 
     private void HandleHit(Vector2 pos, GameObject obj)

@@ -236,7 +236,7 @@ AudioMixerController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: DefaultAudioMixer
+  m_Name: Racing Car Mixer
   m_OutputGroup: {fileID: 0}
   m_MasterGroup: {fileID: 24300002}
   m_Snapshots:
@@ -323,7 +323,7 @@ AudioMixerSnapshotController:
     1cd0bf6afaaafea4d88466685c74519e: 0.15100001
     58add57dfb95e3748b5259aaaff49296: 171
     38f4a06e7c7899a4eaa512e6d354af37: 0.028544791
-    16de9fce24898af41a06e8e0dad4a07c: -0.18620092
+    16de9fce24898af41a06e8e0dad4a07c: 5.0500603
     43318dcf963406641979dc45d5e3a8f5: 0.1
   m_TransitionOverrides: {}
 --- !u!243 &1213524012619085090

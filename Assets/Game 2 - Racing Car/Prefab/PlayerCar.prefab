@@ -273,7 +273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   totalLaps: 3
-  playerNumber: 0
+  playerColor: 0
   lapScore: {fileID: 0}
 --- !u!1 &6567595428103518701
 GameObject:
@@ -418,9 +418,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   carMovementController: {fileID: 5208831481805875038}
-  minSpeed: 1
-  maxSpeed: 15
   minPitch: 1
-  maxPitch: 4
+  maxPitch: 7
   minVolume: 0.5
   maxVolume: 1
