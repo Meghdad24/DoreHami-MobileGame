@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/StartScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Game 1 - Frozen Breaks (2Player).unity
+    path: Assets/Scenes/Game 1/Game 1 - Frozen Breaks (2Player).unity
     guid: ca0e1f6a0df16684cb4fa315030b0ba0
   - enabled: 1
     path: Assets/Scenes/Game 2/Game 2 - Racing Car Mobile (2Player).unity
@@ -33,10 +33,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Game 3/Game 3 - Whack a Mole (2vs2).unity
     guid: c1460394104e8814c804b8cd6ad93419
   - enabled: 1
-    path: Assets/Scenes/Game 4 - Beach Ball (2Player).unity
+    path: Assets/Scenes/Game 4/Game 4 - Beach Ball (2Player).unity
     guid: 2d46df3cfb2734447bda59e1541bf241
   - enabled: 1
-    path: Assets/Scenes/Game 5 - Team Fighter (2vs2).unity
+    path: Assets/Scenes/Game 5/Game 5 - Team Fighter (2vs2).unity
     guid: bf227053e6804894eb1bf8724c28a693
   m_configObjects:
     com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: 56f796d4be3e6e64c8b50d0668e479b2, type: 2}

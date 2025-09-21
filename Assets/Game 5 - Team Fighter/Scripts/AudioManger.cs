@@ -1,67 +1,88 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class AudioManger : MonoBehaviour
+public class AudioMangerTF : MonoBehaviour
 {
-    private enum AudioType
-    {
-        SUCCESS_PUNCH,
-        MISS_PUNCH,
-        OUCH
-    }
-
+    [Header("Audio Sources")]
     [SerializeField] private AudioSource BGM;
-    [SerializeField] private List<AudioSource> Fighter1SFXs = new List<AudioSource>();
-    [SerializeField] private List<AudioSource> Fighter2SFXs = new List<AudioSource>();
+    [SerializeField] private AudioSource victoryDrumAudioSource;
+    [SerializeField] private AudioSource finalBellRingAudioSource;
+    [SerializeField] private AudioSource knockOutAudioSource;
 
-    public AudioManger Instance { get; private set; }
+    [Header("Audio Sources (FihterOne SFXs)")]
+    [SerializeField] private AudioSource successPunchAudioSourceFighter1;
+
+    [Header("Audio Sources (FihterTwo SFXs)")]
+    [SerializeField] private AudioSource successPunchAudioSourceFighter2;
+
+    public static AudioMangerTF instance;
 
     private void Awake()
     {
-        if (Instance == null)
-            Instance = this;
+        if (instance == null) instance = this;
+        else Destroy(gameObject);
     }
 
-    private void Start()
-    {
-        if (BGM != null)
-            BGM.Play();
-    }
-
-    public void Fighter1MissPunch()
-    {
-        var a = Fighter1SFXs[0];
-        if (a != null) a.Play();
-    }
-
-    public void Fighter2MissPunch()
-    {
-        var a = Fighter2SFXs[0];
-        if (a != null) a.Play();
-    }
-
+ 
     public void Fighter1SuccessPunch()
     {
-        var a = Fighter1SFXs[1];
-        if (a != null) a.Play();
+        if (successPunchAudioSourceFighter1 != null)
+        {
+            successPunchAudioSourceFighter1.Play();
+        }
     }
 
     public void Fighter2SuccessPunch()
     {
-        var a = Fighter2SFXs[1];
-        if (a != null) a.Play();
+        if (successPunchAudioSourceFighter2 != null)
+        {
+            successPunchAudioSourceFighter2.Play();
+        }
     }
 
-    public void Fighter1GetHit()
+
+    public void VictoryDrumPlay()
     {
-        var a = Fighter1SFXs[2];
-        if (a != null) a.Play();
+        if (victoryDrumAudioSource != null)
+        {
+            victoryDrumAudioSource.Play();
+        }
     }
 
-    public void Fighter2GetHit()
+    public void FinalBellRingPlay()
     {
-        var a = Fighter2SFXs[2];
-        if (a != null) a.Play();
+        if (finalBellRingAudioSource != null)
+        {
+            finalBellRingAudioSource.Play();
+        }
     }
 
+    public void KnockOutPlay()
+    {
+        if (knockOutAudioSource != null)
+        {
+            knockOutAudioSource.Play();
+        }
+    }
+
+
+    public IEnumerator FadeOutAndStopBGM(float fadeDuration)
+    {
+        if (BGM == null || !BGM.isPlaying)
+            yield break;
+
+        float startVolume = BGM.volume;
+        float time = 0f;
+
+        while (time < fadeDuration)
+        {
+            time += Time.deltaTime;
+            BGM.volume = Mathf.Lerp(startVolume, 0f, time / fadeDuration);
+            yield return null;
+        }
+
+        BGM.Stop();
+        BGM.volume = startVolume;
+    }
 }

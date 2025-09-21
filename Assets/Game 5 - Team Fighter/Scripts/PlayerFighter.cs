@@ -4,24 +4,26 @@ using UnityEngine.UI;
 
 public class PlayerFighter : MonoBehaviour
 {
-    [SerializeField] private PlayerColor.Color teamColor;
+    private enum TeamNumber
+    {
+        One,
+        Two
+    }
 
+    [SerializeField] private GameManagerTF gamemanagerTF;
+
+    [SerializeField] private TeamNumber teamNumber;
+
+    [Header("Health Settings")]
+    [SerializeField] private float maxHealth;
+    [SerializeField] private Slider healthBar;
     private float health;
 
-    [SerializeField] private float maxHealth;
 
-    [SerializeField] private Slider healthBar;
-
+    [Header("Attack & Guard Settings")]
     [SerializeField] private float attackDamage;
-
-    private bool closingGuard = false;
-
-    [Header("Guard Settings")]
     [SerializeField, Range(0f, 1f)] private float guardReduction = 0.5f;
-
-    //public float AttackDamage => attackDamage;
-
-    //public event Action OnDeath;
+    private bool closingGuard = false;
 
     private void Awake()
     {
@@ -56,7 +58,7 @@ public class PlayerFighter : MonoBehaviour
         UpdateHealthBar();
 
         if (health <= 0)
-            SceneManager.GameOver(null, teamColor);
+            StartCoroutine(gamemanagerTF.HealthFinishCoroutine(teamNumber.ToString()));
     }
 
     private void UpdateHealthBar()

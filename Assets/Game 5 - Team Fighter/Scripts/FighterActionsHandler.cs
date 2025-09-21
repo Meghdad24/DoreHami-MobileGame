@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class FighterActionsHandler : MonoBehaviour
 {
+    [SerializeField] private FighterAnimationHandler animationManager;
+
     [SerializeField] private VirtualButton attackButton;
     [SerializeField] private VirtualButton emergencyDefeatButton;
     [SerializeField] private RectangleRollerHandler rollerHandler;
@@ -33,12 +35,23 @@ public class FighterActionsHandler : MonoBehaviour
 
     IEnumerator AttackCoroutine()
     {
-        Debug.Log("Button clicked!");
-        
         canAttack = false;
         
         rollerHandler.TryRollAction(
-            onSuccess: () => fighter.Attack(enemy),
+            onSuccess: () =>
+            {
+                fighter.Attack(enemy);
+                if (Random.Range(-0.5f, 0.5f) > 0)
+                {
+                    Debug.Log("LeftPunch");
+                    StartCoroutine(animationManager.FighterLeftPunch());
+                }
+                else
+                {
+                    Debug.Log("RightPunch");
+                    StartCoroutine(animationManager.FighterRightPunch());
+                }
+            },
             onFail: () => Debug.Log("Attack Missed...")
         );
                 
