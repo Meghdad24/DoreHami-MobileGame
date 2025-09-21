@@ -1,6 +1,7 @@
 using UnityEngine;
 using System;
 using System.Collections.Generic;
+using UnityEngine.EventSystems;
 
 public class InputManagerWM : MonoBehaviour
 {
@@ -38,45 +39,40 @@ public class InputManagerWM : MonoBehaviour
     {
         foreach (Touch touch in Input.touches)
         {
-            // Only process touches that just began
             if (touch.phase == TouchPhase.Began)
             {
+                if (IsPointerOverUI(touch.fingerId))
+                    continue;
+
                 Vector2 pos = mainCamera.ScreenToWorldPoint(touch.position);
                 RaycastHit2D hit = Physics2D.Raycast(pos, Vector2.zero);
 
                 if (hit.collider != null)
-                {
                     OnHit?.Invoke(pos, hit.collider.gameObject);
-                    OnHitWithFingerId?.Invoke(touch.fingerId, pos, hit.collider.gameObject);
-                }
                 else
-                {
                     OnTap?.Invoke(pos);
-                    OnTapWithFingerId?.Invoke(touch.fingerId, pos);
-                }
             }
         }
     }
+
 
     private void ProcessMouseInput()
     {
         if (Input.GetMouseButtonDown(0))
         {
+            if (IsPointerOverUI())
+                return;
+
             Vector2 pos = mainCamera.ScreenToWorldPoint(Input.mousePosition);
             RaycastHit2D hit = Physics2D.Raycast(pos, Vector2.zero);
 
             if (hit.collider != null)
-            {
                 OnHit?.Invoke(pos, hit.collider.gameObject);
-                OnHitWithFingerId?.Invoke(0, pos, hit.collider.gameObject); // Use 0 for mouse
-            }
             else
-            {
                 OnTap?.Invoke(pos);
-                OnTapWithFingerId?.Invoke(0, pos); // Use 0 for mouse
-            }
         }
     }
+
 
     // Optional: Helper method to check if a specific finger is currently touching
     public bool IsFingerTouching(int fingerId)
@@ -103,5 +99,22 @@ public class InputManagerWM : MonoBehaviour
             }
         }
         return positions;
+    }
+
+    private bool IsPointerOverUI(int fingerId = -1)
+    {
+        if (EventSystem.current == null)
+            return false;
+
+        PointerEventData eventData = new PointerEventData(EventSystem.current);
+
+        if (fingerId == -1)
+            eventData.position = Input.mousePosition;
+        else
+            eventData.position = Input.GetTouch(fingerId).position;
+
+        List<RaycastResult> results = new List<RaycastResult>();
+        EventSystem.current.RaycastAll(eventData, results);
+        return results.Count > 0;
     }
 }
