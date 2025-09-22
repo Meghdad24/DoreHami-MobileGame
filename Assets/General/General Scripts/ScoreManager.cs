@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class ScoreManager : MonoBehaviour
 {
+    [SerializeField] private WinnerHandler winnerHandler;
 
     [SerializeField] private List<TextMeshProUGUI> TextMeshProUGUIs = new List<TextMeshProUGUI>();
 
@@ -19,7 +20,7 @@ public class ScoreManager : MonoBehaviour
         ChangeScoreOfSpeceficPlayer(playerNumber, value);
         UpdateSpeceficTxtMesh(playerNumber);
         if (playerList[playerNumber].GetScore() >= maxScore)
-            StartCoroutine(FinishGame(playerNumber));
+            StartCoroutine(winnerHandler.WinTimeLineCoroutine(playerNumber));
     }
 
     private void ChangeScoreOfSpeceficPlayer(int playerNumber, int value)
@@ -39,12 +40,4 @@ public class ScoreManager : MonoBehaviour
             TextMeshProUGUIs[playerNumber].SetText(playerList[playerNumber].GetScore().ToString());
         }
     }
-
-    IEnumerator FinishGame(int playerNumber)
-    {
-        Debug.Log($"Player {playerNumber} Win!!");
-        yield return new WaitForSeconds(3);
-        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
-    }
-
 }

@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class LapManager : MonoBehaviour
 {
+    [SerializeField] private WinnerHandler winnerHandler;
+
     [SerializeField] private int totalLaps = 3;
     [SerializeField] private PlayerColor.Color playerColor;
     private int currentLap = 0;
@@ -29,7 +31,7 @@ public class LapManager : MonoBehaviour
                 if (currentLap >= totalLaps)
                 {
                     Debug.Log($"Player {playerColor} Win!!");
-                    Invoke("BackToMenu", 1f);
+                    StartCoroutine(winnerHandler.WinTimeLineCoroutine((int)playerColor - 1));
                 }
             }
             else
@@ -37,10 +39,5 @@ public class LapManager : MonoBehaviour
                 nextCheckpoint++;
             }
         }
-    }
-
-    public void BackToMenu()
-    {
-        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
     }
 }

@@ -11,6 +11,10 @@ public class SquirrelSpawner : MonoBehaviour
     
     [SerializeField] private SpawnEffects spawnEffects;
 
+    [SerializeField] private int timeToNextSpeed = 10;
+    [SerializeField] private float speedIncreamentFactor = 0.8f;
+
+
     private GameObject[] spawnerPoints;
 
     void Start()
@@ -23,9 +27,40 @@ public class SquirrelSpawner : MonoBehaviour
             return;
         }
 
+        StartCoroutine(SpawnSequence());
+    }
+
+    IEnumerator SpawnSequence()
+    {
+        //Level1
         for (int i = 0; i < molePrefabs.Count; i++)
         {
-            StartCoroutine(SpawnCycleSquirrels(molePrefabs[i], spawnDelaysList[i], lifeTimesList[i]));
+            StartCoroutine(SpawnCycleSquirrels(molePrefabs[i],
+                spawnDelaysList[i],
+                lifeTimesList[i]));
+            yield return new WaitForSeconds(0.7f);
+        }
+
+        yield return new WaitForSeconds(timeToNextSpeed);
+        
+        //Level2
+        for (int i = 0; i < spawnDelaysList.Count; i++)
+        {
+            StartCoroutine(SpawnCycleSquirrels(molePrefabs[i],
+                spawnDelaysList[i],
+                lifeTimesList[i] * speedIncreamentFactor));
+            yield return new WaitForSeconds(0.7f);
+        }
+
+        yield return new WaitForSeconds(timeToNextSpeed);
+
+        //Level3
+        for (int i = 0; i < spawnDelaysList.Count; i++)
+        {
+            StartCoroutine(SpawnCycleSquirrels(molePrefabs[i],
+                spawnDelaysList[i] * speedIncreamentFactor,
+                lifeTimesList[i] * speedIncreamentFactor * speedIncreamentFactor));
+            yield return new WaitForSeconds(0.7f);
         }
     }
 

@@ -4,11 +4,13 @@ using UnityEngine.SceneManagement;
 
 public class FBGameManager : MonoBehaviour
 {
+    [SerializeField] private WinnerHandler winnerHandler;
     [SerializeField] private TextMeshProUGUI player1Score;
     [SerializeField] private TextMeshProUGUI player2Score;
     [SerializeField] private FishSpawner fishSpawner;
 
     [SerializeField] private int maxScore = 10;
+    [SerializeField] private bool isGameFinished = false;
 
     private void Start()
     {
@@ -24,12 +26,14 @@ public class FBGameManager : MonoBehaviour
 
     private void Update()
     {
-        if (int.Parse(player1Score.text) >= maxScore)
+        if (int.Parse(player1Score.text) >= maxScore && !isGameFinished)
         {
-            UnityEngine.SceneManagement.SceneManager.LoadScene(1);
-        } else if (int.Parse(player2Score.text) >= maxScore)
+            isGameFinished = true;
+            StartCoroutine(winnerHandler.WinTimeLineCoroutine(0));
+        } else if (int.Parse(player2Score.text) >= maxScore && !isGameFinished)
         {
-            UnityEngine.SceneManagement.SceneManager.LoadScene(1);
+            isGameFinished = true;
+            StartCoroutine(winnerHandler.WinTimeLineCoroutine(1));
         }
     }
 }

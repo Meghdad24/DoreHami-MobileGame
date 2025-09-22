@@ -68,4 +68,9 @@ public class SceneManager : MonoBehaviour
         new WaitForSeconds(10);
         UnityEngine.SceneManagement.SceneManager.LoadScene(0);
     }
+
+    public static void GameOver()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+    }
 }
