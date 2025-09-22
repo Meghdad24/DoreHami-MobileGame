@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1165881245374205586}
   - component: {fileID: 5189520359115314624}
   m_Layer: 0
-  m_Name: Particle System
+  m_Name: Dust Particle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

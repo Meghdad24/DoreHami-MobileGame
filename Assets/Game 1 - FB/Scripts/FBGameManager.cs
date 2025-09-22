@@ -4,9 +4,11 @@ using UnityEngine.SceneManagement;
 
 public class FBGameManager : MonoBehaviour
 {
-    public TextMeshProUGUI player1Score;
-    public TextMeshProUGUI player2Score;
-    public FishSpawner fishSpawner; // New reference to the spawner script
+    [SerializeField] private TextMeshProUGUI player1Score;
+    [SerializeField] private TextMeshProUGUI player2Score;
+    [SerializeField] private FishSpawner fishSpawner;
+
+    [SerializeField] private int maxScore = 10;
 
     private void Start()
     {
@@ -22,7 +24,10 @@ public class FBGameManager : MonoBehaviour
 
     private void Update()
     {
-        if (int.Parse(player1Score.text) >= 15 || int.Parse(player2Score.text) >= 15)
+        if (int.Parse(player1Score.text) >= maxScore)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene(1);
+        } else if (int.Parse(player2Score.text) >= maxScore)
         {
             UnityEngine.SceneManagement.SceneManager.LoadScene(1);
         }
