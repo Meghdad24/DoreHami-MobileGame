@@ -3,27 +3,11 @@ using System.Collections;
 
 public class MenuAudioManager : MonoBehaviour
 {
-    public static MenuAudioManager Instance;
-
     private Coroutine backgroundAudioCoroutine;
 
     [Header("UI Sounds")]
     [SerializeField] private AudioSource backorundAudioSource;
     [SerializeField] private AudioSource buttonClickAudioSource;
-
-
-    void Awake()
-    {
-        if (Instance == null)
-        {
-            Instance = this;
-            AudioSource[] audioSources = GetComponentsInChildren<AudioSource>();
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
-    }
 
     private void Start()
     {

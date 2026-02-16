@@ -8,6 +8,8 @@ public class WinnerHandler : MonoBehaviour
     [SerializeField] private GameObject winPariclePrefab;
     [SerializeField] private AudioSource winAudioSource;
 
+    private bool isFinishGame = false;
+
     private void Awake()
     {
         winAudioSource.playOnAwake = false;
@@ -17,17 +19,22 @@ public class WinnerHandler : MonoBehaviour
 
     private void Start()
     {
-        foreach (Transform t in spawnPointList)
-        {
-            Instantiate(winPariclePrefab, t);
-        }
+        //For Debug Position
+        //foreach (Transform t in spawnPointList)
+        //{
+        //    Instantiate(winPariclePrefab, t);
+        //}
     }
 
     public IEnumerator WinTimeLineCoroutine(int winnerIndex)
     {
-        winAudioSource.Play();
-        Instantiate(winPariclePrefab, spawnPointList[winnerIndex]);
-        yield return new WaitForSeconds(7);
-        SceneManager.GameOver();
+        if (!isFinishGame)
+        {
+            isFinishGame = true;
+            winAudioSource.Play();
+            Instantiate(winPariclePrefab, spawnPointList[winnerIndex]);
+            yield return new WaitForSeconds(2);
+            SceneManager.GameOver();
+        }
     }
 }
