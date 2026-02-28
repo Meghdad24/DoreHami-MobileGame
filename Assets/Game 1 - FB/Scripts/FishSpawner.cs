@@ -6,9 +6,12 @@ public class FishSpawner : MonoBehaviour
     [Header("Fish Spawning Settings")]
     public GameObject fishPrefab;
     public float duration = 0.9f;
-    public float arcHeight = 2.0f;
-    public float interval = 1.2f;
-    public float padding = 0.7f;
+    public float minXLength = 0.5f;
+    public float maxXLength = 2.0f;
+    public float minYLength = 0.5f;
+    public float maxYLength = 2.0f;
+    public float minInterval = 0.8f;
+    public float maxInterval = 1.6f;
 
     private Camera cam;
 
@@ -23,7 +26,8 @@ public class FishSpawner : MonoBehaviour
         while (true)
         {
             yield return StartCoroutine(SpawnOne());
-            yield return new WaitForSeconds(interval);
+            float randomInterval = Random.Range(minInterval, maxInterval);
+            yield return new WaitForSeconds(randomInterval);
         }
     }
 
@@ -34,12 +38,16 @@ public class FishSpawner : MonoBehaviour
         float zDepth = Mathf.Abs(cam.transform.position.z);
         Vector2 start = cam.ViewportToWorldPoint(new Vector3(0.5f, 0.5f, zDepth));
 
-        float vx = Random.Range(padding, 1f - padding);
-        float vy = Random.Range(padding, 1f - padding);
-        Vector2 end = cam.ViewportToWorldPoint(new Vector3(vx, vy, zDepth));
+        float signX = Random.value > 0.5f ? 1f : -1f;
+        float absDx = Random.Range(minXLength, maxXLength);
+        float dx = signX * absDx;
 
-        Vector2 dir = (end - start).normalized;
-        Vector2 normal = new Vector2(-dir.y, dir.x);
+        float signY = Random.value > 0.5f ? 1f : -1f;
+        float absDy = Random.Range(minYLength, maxYLength);
+        float dy = signY * absDy;
+
+        Vector2 end = start + new Vector2(dx, dy);
+
 
         GameObject fishInstance = Instantiate(fishPrefab, start, Quaternion.identity);
         var col = fishInstance.GetComponent<Collider2D>();
@@ -50,8 +58,8 @@ public class FishSpawner : MonoBehaviour
         while (t < 1f)
         {
             t += Time.deltaTime / Mathf.Max(0.0001f, duration);
-            float k = t * t * (3f - 2f * t);
-            Vector2 pos = Vector2.Lerp(start, end, k) + normal * arcHeight * (4f * k * (1f - k));
+            float k = 1 - (1 - t) * (1 - t);
+            Vector2 pos = Vector2.Lerp(start, end, k);
             fishInstance.transform.position = pos;
 
             Vector2 vel = pos - prev;

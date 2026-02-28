@@ -1,6 +1,5 @@
-using Unity.VisualScripting;
+using System.Collections;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -8,8 +7,20 @@ public class PlayerMovement : MonoBehaviour
     {
         IDLE,
         RUNNING,
-        GLIDING
+        GLIDING,
+        FALLING
     };
+
+    private bool lockJoystick = false;
+
+    public bool LockJoystick
+    {
+        get { return lockJoystick; }
+        set { lockJoystick = value; }
+    }
+
+    [SerializeField] private TrailRenderer trailRenderer;
+    [SerializeField] private float trailPauseDelay = 1f;
 
     [Header("Movement Settings")]
     [Tooltip("Movement speed in units per second")]
@@ -19,18 +30,27 @@ public class PlayerMovement : MonoBehaviour
     [Tooltip("Joystick input reference")]
     [SerializeField] private FixedJoystick joystick;
 
+    public bool isSpawned = false;
     private Rigidbody2D rb;
 
-    private State state;
-    private bool isStart;
+    [SerializeField] private State state;
     private Vector2 last2DVelocity;
+
+    private Vector2 input;
+
+    public int upsideFactor = 1;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         state = State.IDLE;
+        input = new Vector2(joystick.Horizontal, joystick.Vertical);
     }
 
+    void Start()
+    {
+        Spawn();
+    }
     // Update is called once per frame
     void Update()
     {
@@ -41,27 +61,46 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public void Spawn()
+    {
+        state = State.IDLE;
+        isSpawned = true;
+        transform.up = Vector2.up * upsideFactor;
+        rb.linearDamping = 2f;
+    }
+
+    public void Despawn()
+    {
+        isSpawned = false;
+        rb.linearVelocity = Vector2.zero;
+    }
+
     private void movementState()
     {
-        Vector2 input = new Vector2(joystick.Horizontal, joystick.Vertical);
-
-        if ((input.magnitude == 0f) && !isStart)
+        if (isSpawned)
         {
-            state = State.IDLE;
-        }
-        else if ((input.magnitude == 0f) && isStart && !state.Equals(State.GLIDING))
-        {
-            state = State.GLIDING;
-            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
-            rb.linearVelocity = last2DVelocity * glidingSpeed;
-        }
-        else if (input.magnitude > 0f)
-        {
-            state = State.RUNNING;
-            isStart = true;
-            rb.constraints &= ~RigidbodyConstraints2D.FreezeRotation;
-            transform.up = input;
-            rb.linearVelocity = input * moveSpeed;
+            if (!LockJoystick)
+            {
+                input.x = joystick.Horizontal;
+                input.y = joystick.Vertical;
+            } else
+            {
+                input = Vector2.zero;
+            }
+            if ((input.magnitude == 0f) && state.Equals(State.RUNNING))
+            {
+                state = State.GLIDING;
+                rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
+                rb.linearVelocity = last2DVelocity * glidingSpeed;
+                rb.linearDamping = 0.0f;
+            }
+            else if (input.magnitude > 0f)
+            {
+                state = State.RUNNING;
+                transform.up = input;
+                rb.linearVelocity = transform.up * moveSpeed;
+                rb.linearDamping = 2f;
+            }
         }
     }
 
@@ -70,11 +109,18 @@ public class PlayerMovement : MonoBehaviour
         return state;
     }
 
+    public void ChangeState(State newState)
+    {
+        state = newState;
+    }
+
     void OnCollisionEnter2D(Collision2D col)
     {
-        if (!col.collider.CompareTag("Wall")) return;
+        // if (!col.collider.CompareTag("Wall")) return;
 
         if (!state.Equals(State.GLIDING)) return;
+
+        trailRenderer.emitting = false;
 
         // contact normal from first hit
         Vector2 n = col.GetContact(0).normal;
@@ -90,5 +136,14 @@ public class PlayerMovement : MonoBehaviour
         // rotate the penguin to face the new direction
         if (r.sqrMagnitude > 0.0001f)
             transform.up = r;
+
+        StartCoroutine(TrailStartWithDelay());
+    }
+
+
+    IEnumerator TrailStartWithDelay()
+    {
+        yield return new WaitForSeconds(trailPauseDelay);
+        trailRenderer.emitting = true;
     }
 }
