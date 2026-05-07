@@ -1,22 +1,26 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Collider2D))]
 public class CheckPointGate : MonoBehaviour
 {
-    public int checkpointNumber;
+    [Min(1)] public int checkpointNumber = 1;
     public bool isFinishLine = false;
 
-    private LapManager lapManager;
+    private void OnValidate()
+    {
+        checkpointNumber = Mathf.Max(1, checkpointNumber);
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (!other.CompareTag("Player"))
         {
-            lapManager = other.gameObject.GetComponent<LapManager>();
-            Debug.Log($"Entered player to CP {checkpointNumber}!");
-            if (lapManager != null)
-            {
-                lapManager.CheckpointPassed(checkpointNumber, isFinishLine);
-            }
+            return;
+        }
+
+        if (other.TryGetComponent(out LapManager lapManager))
+        {
+            lapManager.CheckpointPassed(checkpointNumber, isFinishLine);
         }
     }
 }

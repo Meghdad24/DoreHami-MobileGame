@@ -2,18 +2,31 @@ using UnityEngine;
 
 public class InputHandler : MonoBehaviour
 {
-    public FixedJoystick joystick;
-    public CarMovementController carController;
+    [SerializeField] private FixedJoystick joystick;
+    [SerializeField] private CarMovementController carController;
 
-    private Vector2 joystickDirection;
+    private void Awake()
+    {
+        if (carController == null)
+        {
+            carController = GetComponent<CarMovementController>();
+        }
+    }
 
     private void Update()
     {
-        joystickDirection = new Vector2(joystick.Horizontal, joystick.Vertical);
-    }
+        if (carController == null)
+        {
+            return;
+        }
 
-    private void FixedUpdate()
-    {
+        if (joystick == null)
+        {
+            carController.SetInput(Vector2.zero);
+            return;
+        }
+
+        Vector2 joystickDirection = new Vector2(joystick.Horizontal, joystick.Vertical);
         carController.SetInput(joystickDirection);
     }
 }

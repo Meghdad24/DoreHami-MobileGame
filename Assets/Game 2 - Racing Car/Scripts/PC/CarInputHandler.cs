@@ -1,24 +1,28 @@
 using UnityEngine;
 
+[RequireComponent(typeof(CarController))]
 public class CarInputHandler : MonoBehaviour
 {
-    private CarController carController;
+    [SerializeField] private string horizontalAxis = "Horizontal";
+    [SerializeField] private string verticalAxis = "Vertical";
 
-    private Vector2 inputVector;
+    private CarController carController;
 
     private void Awake()
     {
         carController = GetComponent<CarController>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        inputVector = Vector2.zero;
+        if (carController == null)
+        {
+            return;
+        }
 
-        inputVector.x = Input.GetAxis("Horizontal");
-        inputVector.y = Input.GetAxis("Vertical");
-
+        Vector2 inputVector = new Vector2(
+            Input.GetAxis(horizontalAxis),
+            Input.GetAxis(verticalAxis));
 
         carController.SetInputVector(inputVector);
     }

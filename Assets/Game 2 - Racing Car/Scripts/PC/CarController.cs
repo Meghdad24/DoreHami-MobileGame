@@ -1,24 +1,26 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class CarController : MonoBehaviour
 {
-    public float driftFactor = 0.95f;
-    public float accelerationFactor = 30f;     
-    public float turnFactor = 3.5f;
-    public float maxSpeed = 15f;
+    [SerializeField, Range(0f, 1f)] private float driftFactor = 0.95f;
+    [SerializeField] private float accelerationFactor = 30f;
+    [SerializeField] private float turnFactor = 3.5f;
+    [SerializeField] private float maxSpeed = 15f;
+    [SerializeField, Range(0f, 1f)] private float reverseSpeedMultiplier = 0.5f;
 
-    private float accelerationInput = 0;
-    private float steeringInput = 0;
+    private float accelerationInput;
+    private float steeringInput;
 
-    private float rotationAngle = 0;
+    private float rotationAngle;
     private float forwardVelocity;
 
     private Rigidbody2D carRigidBody2D;
 
-
     private void Awake()
     {
         carRigidBody2D = GetComponent<Rigidbody2D>();
+        rotationAngle = carRigidBody2D.rotation;
     }
 
     private void FixedUpdate()
@@ -32,20 +34,20 @@ public class CarController : MonoBehaviour
     {
         forwardVelocity = Vector2.Dot(transform.up, carRigidBody2D.linearVelocity);
 
-        if (forwardVelocity > maxSpeed && accelerationInput > 0)
+        if (forwardVelocity > maxSpeed && accelerationInput > 0f)
             return;
 
-        if (forwardVelocity < -maxSpeed * 0.5 && accelerationInput < 0)
+        float maxReverseSpeed = -maxSpeed * reverseSpeedMultiplier;
+        if (forwardVelocity < maxReverseSpeed && accelerationInput < 0f)
             return;
 
-        if (carRigidBody2D.linearVelocity.sqrMagnitude > maxSpeed * maxSpeed && accelerationInput > 0)
+        if (carRigidBody2D.linearVelocity.sqrMagnitude > maxSpeed * maxSpeed && accelerationInput > 0f)
             return;
 
-
-        if (accelerationInput == 0)
-            carRigidBody2D.linearDamping = Mathf.Lerp(carRigidBody2D.linearDamping, 3.0f, Time.fixedDeltaTime * 3);
+        if (Mathf.Approximately(accelerationInput, 0f))
+            carRigidBody2D.linearDamping = Mathf.Lerp(carRigidBody2D.linearDamping, 3.0f, Time.fixedDeltaTime * 3f);
         else
-            carRigidBody2D.linearDamping = 0;
+            carRigidBody2D.linearDamping = 0f;
 
         Vector2 engineForceVector = transform.up * accelerationInput * accelerationFactor;
 
@@ -54,7 +56,7 @@ public class CarController : MonoBehaviour
 
     private void ApplySteering()
     {
-        float minSpeedBeforeAllowTurningFactor = (carRigidBody2D.linearVelocity.magnitude / 8);
+        float minSpeedBeforeAllowTurningFactor = carRigidBody2D.linearVelocity.magnitude / 8f;
         minSpeedBeforeAllowTurningFactor = Mathf.Clamp01(minSpeedBeforeAllowTurningFactor);
 
 
@@ -73,11 +75,12 @@ public class CarController : MonoBehaviour
 
     public void SetInputVector(Vector2 inputVector)
     {
-        steeringInput = inputVector.x;
-        accelerationInput = inputVector.y;
+        Vector2 clampedInput = Vector2.ClampMagnitude(inputVector, 1f);
+        steeringInput = clampedInput.x;
+        accelerationInput = clampedInput.y;
     }
 
-    float GetLaterVelocity()
+    private float GetLateralVelocity()
     {
         return Vector2.Dot(transform.right, carRigidBody2D.linearVelocity);
     }
@@ -89,18 +92,23 @@ public class CarController : MonoBehaviour
 
     public bool IsTireScreeching(out float laterVelocity, out bool isBreaking)
     {
-        laterVelocity = GetLaterVelocity();
-        isBreaking = false;
+        laterVelocity = GetLateralVelocity();
+        isBreaking = accelerationInput < 0f && forwardVelocity > 0f;
 
-        if (accelerationInput < 0 && forwardVelocity > 0)
+        if (isBreaking)
         {
-            isBreaking = true;
             return true;
         }
 
-        if (Mathf.Abs(GetLaterVelocity()) > 4.0f)
-            return true;
+        return Mathf.Abs(laterVelocity) > 4.0f;
+    }
 
-        return false;
+    private void OnValidate()
+    {
+        driftFactor = Mathf.Clamp01(driftFactor);
+        accelerationFactor = Mathf.Max(0f, accelerationFactor);
+        turnFactor = Mathf.Max(0f, turnFactor);
+        maxSpeed = Mathf.Max(0.1f, maxSpeed);
+        reverseSpeedMultiplier = Mathf.Clamp01(reverseSpeedMultiplier);
     }
 }

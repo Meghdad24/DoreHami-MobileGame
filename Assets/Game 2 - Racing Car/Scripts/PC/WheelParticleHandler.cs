@@ -1,44 +1,48 @@
 using UnityEngine;
 
+[RequireComponent(typeof(ParticleSystem))]
 public class WheelParticleHandler : MonoBehaviour
 {
-    float particleEmissionRate = 0f;
+    [SerializeField] private float brakingEmissionRate = 30f;
+    [SerializeField] private float driftEmissionMultiplier = 2f;
+    [SerializeField] private float emissionResponseSpeed = 5f;
 
-    CarController carController;
-    
-    ParticleSystem particleSystemSmoke;
-    ParticleSystem.EmissionModule particleSystemEmissionModule;
+    private float particleEmissionRate;
+
+    private CarController carController;
+    private ParticleSystem.EmissionModule particleSystemEmissionModule;
 
     private void Awake()
     {
         carController = GetComponentInParent<CarController>();
 
-        particleSystemSmoke = GetComponent<ParticleSystem>();
+        ParticleSystem particleSystemSmoke = GetComponent<ParticleSystem>();
 
         particleSystemEmissionModule = particleSystemSmoke.emission;
 
-        particleSystemEmissionModule.rateOverTime = 0;
+        particleSystemEmissionModule.rateOverTime = 0f;
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Update()
     {
-        
-    }
+        float targetEmissionRate = 0f;
 
-    // Update is called once per frame
-    void Update()
-    {
-        particleEmissionRate = Mathf.Lerp(particleEmissionRate, 0, Time.deltaTime * 5);
-        particleSystemEmissionModule.rateOverTime = particleEmissionRate;
-
-        if (carController.IsTireScreeching(out float laterVelocity, out bool isBreaking))
+        if (carController != null && carController.IsTireScreeching(out float laterVelocity, out bool isBreaking))
         {
             if (isBreaking)
-                particleEmissionRate = 30f;
+                targetEmissionRate = brakingEmissionRate;
             else
-                particleEmissionRate = Mathf.Abs(laterVelocity) * 2;
-
+                targetEmissionRate = Mathf.Abs(laterVelocity) * driftEmissionMultiplier;
         }
+
+        particleEmissionRate = Mathf.Lerp(particleEmissionRate, targetEmissionRate, Time.deltaTime * emissionResponseSpeed);
+        particleSystemEmissionModule.rateOverTime = particleEmissionRate;
+    }
+
+    private void OnValidate()
+    {
+        brakingEmissionRate = Mathf.Max(0f, brakingEmissionRate);
+        driftEmissionMultiplier = Mathf.Max(0f, driftEmissionMultiplier);
+        emissionResponseSpeed = Mathf.Max(0.1f, emissionResponseSpeed);
     }
 }

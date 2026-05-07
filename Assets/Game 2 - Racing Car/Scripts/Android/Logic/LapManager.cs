@@ -1,43 +1,60 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class LapManager : MonoBehaviour
 {
     [SerializeField] private WinnerHandler winnerHandler;
-
-    [SerializeField] private int totalLaps = 3;
+    [SerializeField, Min(1)] private int totalLaps = 3;
     [SerializeField] private PlayerColor.Color playerColor;
-    private int currentLap = 0;
-    private int nextCheckpoint = 1;
     [SerializeField] private TextMeshProUGUI lapScore;
+
+    private int currentLap;
+    private int nextCheckpoint = 1;
+    private bool raceFinished;
 
     private void Awake()
     {
-        lapScore.SetText(currentLap.ToString());
+        totalLaps = Mathf.Max(1, totalLaps);
+        UpdateLapScoreUI();
     }
 
     public void CheckpointPassed(int checkpointNumber, bool isFinishLine)
     {
-        if (checkpointNumber == nextCheckpoint)
+        if (raceFinished || checkpointNumber != nextCheckpoint)
         {
-            if (isFinishLine)
-            {
-                currentLap++;
-                lapScore.SetText(currentLap.ToString());
-                nextCheckpoint = 1;
-                Debug.Log("Lap " + currentLap + $" completed for player {playerColor}.");
+            return;
+        }
 
-                if (currentLap >= totalLaps)
-                {
-                    Debug.Log($"Player {playerColor} Win!!");
-                    StartCoroutine(winnerHandler.WinTimeLineCoroutine((int)playerColor - 1));
-                }
+        if (!isFinishLine)
+        {
+            nextCheckpoint++;
+            return;
+        }
+
+        currentLap = Mathf.Min(currentLap + 1, totalLaps);
+        nextCheckpoint = 1;
+        UpdateLapScoreUI();
+
+        if (currentLap >= totalLaps)
+        {
+            raceFinished = true;
+
+            if (winnerHandler != null)
+            {
+                StartCoroutine(winnerHandler.WinTimeLineCoroutine((int)playerColor - 1));
             }
             else
             {
-                nextCheckpoint++;
+                Debug.LogWarning($"WinnerHandler is missing on player {playerColor}.", this);
             }
+        }
+    }
+
+    private void UpdateLapScoreUI()
+    {
+        if (lapScore != null)
+        {
+            lapScore.SetText(currentLap.ToString());
         }
     }
 }

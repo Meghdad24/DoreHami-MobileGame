@@ -1,23 +1,26 @@
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class CarMovementController : MonoBehaviour
 {
     [SerializeField] private float forwardAcceleration = 5f;
     [SerializeField] private float steerSpeed = 10f;
     [SerializeField] private float maxSpeed = 10f;
-    [SerializeField] private float driftFactor = 0.95f;
+    [SerializeField, Range(0f, 1f)] private float driftFactor = 0.95f;
+    [SerializeField, Range(0f, 1f)] private float steerDeadZone = 0.1f;
 
     private Rigidbody2D rb;
+    private Vector2 inputVector;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
     }
 
-    public void SetInput(Vector2 input)
+    private void FixedUpdate()
     {
-        Vector2 directionOfJoystick = input.normalized;
-        float magnitudeOfJoystick = input.magnitude;
+        Vector2 directionOfJoystick = inputVector.normalized;
+        float magnitudeOfJoystick = Mathf.Clamp01(inputVector.magnitude);
 
         ApplyForwardForce(magnitudeOfJoystick);
         ApplySteeringForce(directionOfJoystick, magnitudeOfJoystick);
@@ -25,20 +28,33 @@ public class CarMovementController : MonoBehaviour
         LimitSpeed();
     }
 
+    public void SetInput(Vector2 input)
+    {
+        inputVector = Vector2.ClampMagnitude(input, 1f);
+    }
+
     private void ApplyForwardForce(float magnitudeOfJoystick)
     {
+        if (magnitudeOfJoystick <= 0f)
+        {
+            return;
+        }
+
         Vector2 forwardVector = transform.up;
-        rb.AddForce(forwardVector * forwardAcceleration * magnitudeOfJoystick * Time.fixedDeltaTime);
+        rb.AddForce(forwardVector * forwardAcceleration * magnitudeOfJoystick, ForceMode2D.Force);
     }
 
     private void ApplySteeringForce(Vector2 directionOfJoystick, float magnitudeOfJoystick)
     {
-        if (magnitudeOfJoystick > 0.1f)
+        if (magnitudeOfJoystick > steerDeadZone)
         {
-            float targetAngle = Mathf.Atan2(directionOfJoystick.y, directionOfJoystick.x) * Mathf.Rad2Deg - 90;
+            float targetAngle = Mathf.Atan2(directionOfJoystick.y, directionOfJoystick.x) * Mathf.Rad2Deg - 90f;
             float angleDifference = Mathf.DeltaAngle(transform.eulerAngles.z, targetAngle);
             rb.angularVelocity = angleDifference * steerSpeed;
+            return;
         }
+
+        rb.angularVelocity = Mathf.Lerp(rb.angularVelocity, 0f, Time.fixedDeltaTime * steerSpeed);
     }
 
     private void ApplyDrift()
@@ -51,10 +67,19 @@ public class CarMovementController : MonoBehaviour
 
     private void LimitSpeed()
     {
-        if (rb.linearVelocity.magnitude > maxSpeed)
+        if (rb.linearVelocity.sqrMagnitude > maxSpeed * maxSpeed)
         {
             rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
         }
+    }
+
+    private void OnValidate()
+    {
+        forwardAcceleration = Mathf.Max(0f, forwardAcceleration);
+        steerSpeed = Mathf.Max(0f, steerSpeed);
+        maxSpeed = Mathf.Max(0.1f, maxSpeed);
+        driftFactor = Mathf.Clamp01(driftFactor);
+        steerDeadZone = Mathf.Clamp01(steerDeadZone);
     }
 
     public float GetSpeed() { return rb.linearVelocity.magnitude; }

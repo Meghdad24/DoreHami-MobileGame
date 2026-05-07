@@ -1,9 +1,10 @@
 using UnityEngine;
 
+[RequireComponent(typeof(TrailRenderer))]
 public class WheelTrailHandler : MonoBehaviour
 {
-    CarController carController;
-    TrailRenderer trailRenderer;
+    private CarController carController;
+    private TrailRenderer trailRenderer;
 
     private void Awake()
     {
@@ -14,18 +15,14 @@ public class WheelTrailHandler : MonoBehaviour
         trailRenderer.emitting = false;
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Update()
     {
-        
-    }
+        bool shouldEmit = false;
+        if (carController != null)
+        {
+            shouldEmit = carController.IsTireScreeching(out _, out _);
+        }
 
-    // Update is called once per frame
-    void Update()
-    {
-        if (carController.IsTireScreeching(out float laterVelocity, out bool isBreaking)) 
-            trailRenderer.emitting = true;
-        else
-            trailRenderer.emitting = false;
+        trailRenderer.emitting = shouldEmit;
     }
 }
