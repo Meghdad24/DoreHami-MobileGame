@@ -3,11 +3,20 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
-    private Rigidbody2D rb2D;
+    private Rigidbody2D  rb2D;
+    private Vector2 previousVelocity;
 
     private void Awake()
     {
         rb2D = GetComponent<Rigidbody2D>();
+    }
+
+    private void FixedUpdate()
+    {
+        if (rb2D != null)
+        {
+            previousVelocity = rb2D.linearVelocity;
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -22,11 +31,20 @@ public class Bullet : MonoBehaviour
         if (collision.gameObject.CompareTag("Enemy"))
             PassAway();
 
-        if (collision.gameObject.CompareTag("Wall"))
+        if (collision.gameObject.CompareTag("Wall") && collision.contactCount > 0)
         {
-            Vector2 wallNormal = collision.contacts[0].normal;
-            Vector2 newVelocity = Vector2.Reflect(rb2D.linearVelocity, wallNormal);
-            rb2D.linearVelocity = newVelocity;
+            Vector2 incomingVelocity = previousVelocity;
+
+            if (incomingVelocity.sqrMagnitude <= Mathf.Epsilon)
+            {
+                incomingVelocity = rb2D.linearVelocity;
+            }
+
+            Vector2 wallNormal = collision.GetContact(0).normal.normalized;
+            Vector2 reflectedDirection = Vector2.Reflect(incomingVelocity.normalized, wallNormal);
+
+            rb2D.linearVelocity = reflectedDirection * incomingVelocity.magnitude;
+            previousVelocity = rb2D.linearVelocity;
         }
     }
 

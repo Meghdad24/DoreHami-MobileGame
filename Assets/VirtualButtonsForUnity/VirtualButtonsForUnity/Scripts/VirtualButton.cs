@@ -6,6 +6,8 @@ using UnityEngine.EventSystems;
 public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
 
+    [SerializeField] private Animator buttonAnimation;
+
     //[SerializeField] private float rotationLimit = 40;
     //[SerializeField] private float rotationSpeed = 15;
 
@@ -27,11 +29,13 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
     {
         //isPressed = true;
         isClicked = true;
+        buttonAnimation.SetBool("isClicked", true);
     }
 
     public void OnPointerUp(PointerEventData pointerEventData)
     {
         //isPressed = false;
+        buttonAnimation.SetBool("isClicked", false);
     }
 
     public bool IsClicked()

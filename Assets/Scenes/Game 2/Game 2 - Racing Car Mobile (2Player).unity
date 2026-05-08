@@ -679,11 +679,23 @@ PrefabInstance:
       objectReference: {fileID: -7825739508571909821, guid: 46b21b5e81a8dbe4aaa3705d4987ab02, type: 2}
     - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: maxSpeed
-      value: 15
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: steerSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: driftFactor
+      value: 0.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: steerDeadZone
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: forwardAcceleration
-      value: 500
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 6084046639719690273, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: joystick
@@ -739,7 +751,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7286564977312100666, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.517
+      value: 0.43
       objectReference: {fileID: 0}
     - target: {fileID: 7286564977312100666, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: m_LocalPosition.z
@@ -888,7 +900,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &245052265
 Transform:
   m_ObjectHideFlags: 0
@@ -5593,8 +5605,40 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1213524012619085090, guid: 46b21b5e81a8dbe4aaa3705d4987ab02, type: 2}
     - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: maxSpeed
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: steerSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: driftFactor
+      value: 0.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: steerDeadZone
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5208831481805875038, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: forwardAcceleration
-      value: 500
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002147535740139394, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: m_Size.y
+      value: 1.0824933
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002147535740139394, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002147535740139394, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.023753256
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002147535740139394, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
+      propertyPath: m_EdgeRadius
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6084046639719690273, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: joystick
@@ -5615,10 +5659,6 @@ PrefabInstance:
     - target: {fileID: 7286564977312100666, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.688
-      objectReference: {fileID: 0}
-    - target: {fileID: 7286564977312100666, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.51
       objectReference: {fileID: 0}
     - target: {fileID: 7286564977312100666, guid: 5240680e02da1cb4c8b99655de0c64ba, type: 3}
       propertyPath: m_LocalPosition.z

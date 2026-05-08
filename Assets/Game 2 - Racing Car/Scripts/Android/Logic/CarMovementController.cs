@@ -3,11 +3,11 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class CarMovementController : MonoBehaviour
 {
-    [SerializeField] private float forwardAcceleration = 5f;
-    [SerializeField] private float steerSpeed = 10f;
-    [SerializeField] private float maxSpeed = 10f;
+    [SerializeField] private float forwardAcceleration = 60f;
+    [SerializeField] private float steerSpeed = 5f;
+    [SerializeField] private float maxSpeed = 3f;
     [SerializeField, Range(0f, 1f)] private float driftFactor = 0.95f;
-    [SerializeField, Range(0f, 1f)] private float steerDeadZone = 0.1f;
+    [SerializeField, Range(0f, 1f)] private float steerDeadZone = 0.5f;
 
     private Rigidbody2D rb;
     private Vector2 inputVector;
