@@ -18,4 +18,11 @@ public class FighterAnimationHandler : MonoBehaviour
         yield return new WaitForSeconds(1);
         fighterAnimator.SetBool("LeftPunch", false);
     }
+
+    public IEnumerator FighterGaurding(float gaurdTime)
+    {
+        fighterAnimator.SetBool("Gaurding", true);
+        yield return new WaitForSeconds(gaurdTime);
+        fighterAnimator.SetBool("Gaurding", false);
+    }
 }

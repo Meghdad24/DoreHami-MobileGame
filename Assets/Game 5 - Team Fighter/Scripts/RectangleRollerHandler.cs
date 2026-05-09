@@ -4,7 +4,11 @@ using UnityEngine;
 public class RectangleRollerHandler : RollerHandler
 {
     float timer = 0f;
-    public float moveSpeed = 2f;
+    public float moveSpeed = 0.5f;
+
+    [SerializeField] private float minSpeed = 0.1f;
+    [SerializeField] private float maxSpeed = 1f;
+    [SerializeField] private float speedUnit = 0.1f;
     public RectTransform cursorLine;
     public float rollerWidth;
 
@@ -31,11 +35,25 @@ public class RectangleRollerHandler : RollerHandler
         }
     }
 
+    public void IncreaseMoveSpeed()
+    {
+        if(moveSpeed>=maxSpeed) {return;}
+        
+        moveSpeed += speedUnit;
+    }
+
+    public void DescreaseMoveSpeed()
+    {
+        if(moveSpeed<=minSpeed) {return;}
+
+        moveSpeed -= speedUnit;
+    }
+
     public override bool CheckInsideZone()
     {
         float cursorY = cursorLine.anchoredPosition.y;
-        float down = successZone.anchoredPosition.y - successZone.sizeDelta.y / 2f;
-        float up = successZone.anchoredPosition.y + successZone.sizeDelta.y / 2f;
+        float down = successZone.anchoredPosition.y - (successZone.sizeDelta.y / 2f);
+        float up = successZone.anchoredPosition.y + (successZone.sizeDelta.y / 2f);
 
         if (cursorY >= down && cursorY <= up)
         {

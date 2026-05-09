@@ -4,6 +4,8 @@ using UnityEngine.UI;
 
 public class PlayerFighter : MonoBehaviour
 {
+
+    [SerializeField] private RectangleRollerHandler rectangleRollerHandler;
     private enum TeamNumber
     {
         One,
@@ -51,8 +53,10 @@ public class PlayerFighter : MonoBehaviour
         if (closingGuard)
         {
             Debug.Log("You get Punch but you are Defencing!");
-            damage *= (1f - guardReduction);
+            damage *= 1f - guardReduction;
         }
+
+        rectangleRollerHandler.DescreaseMoveSpeed();
 
         health = Mathf.Max(0, health - damage);
         UpdateHealthBar();
@@ -69,5 +73,6 @@ public class PlayerFighter : MonoBehaviour
     public void Attack(PlayerFighter enemy)
     {
         enemy.GetDamage(attackDamage);
+        rectangleRollerHandler.IncreaseMoveSpeed();
     }
 }

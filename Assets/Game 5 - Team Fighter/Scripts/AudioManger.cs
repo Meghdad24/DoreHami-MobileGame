@@ -16,6 +16,9 @@ public class AudioMangerTF : MonoBehaviour
     [Header("Audio Sources (FihterTwo SFXs)")]
     [SerializeField] private AudioSource successPunchAudioSourceFighter2;
 
+    [SerializeField] private AudioSource gaurdPunchAudioSourceFighter;
+
+
     public static AudioMangerTF instance;
 
     private void Awake()
@@ -30,6 +33,14 @@ public class AudioMangerTF : MonoBehaviour
         if (successPunchAudioSourceFighter1 != null)
         {
             successPunchAudioSourceFighter1.Play();
+        }
+    }
+
+    public void FighterGaurdPunch()
+    {
+        if (gaurdPunchAudioSourceFighter != null)
+        {
+            gaurdPunchAudioSourceFighter.Play();
         }
     }
 

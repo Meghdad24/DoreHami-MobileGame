@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1865.26 939.99">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #84aa00;
+      }
+
+      .cls-2 {
+        fill: url(#New_Pattern);
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #8cb107;
+      }
+    </style>
+    <pattern id="New_Pattern" data-name="New Pattern" x="0" y="0" width="240.66" height="240.66" patternTransform="translate(992.57 2624.79)" patternUnits="userSpaceOnUse" viewBox="0 0 240.66 240.66">
+      <g>
+        <rect class="cls-3" width="240.66" height="240.66"/>
+        <g>
+          <rect class="cls-4" x="180.49" y="180.49" width="60.16" height="60.16"/>
+          <rect class="cls-1" x="120.33" y="180.49" width="60.16" height="60.16"/>
+          <rect class="cls-4" x="60.16" y="180.49" width="60.16" height="60.16"/>
+          <rect class="cls-1" x="0" y="180.49" width="60.16" height="60.16"/>
+        </g>
+        <g>
+          <rect class="cls-4" x="180.49" y="60.16" width="60.16" height="60.16"/>
+          <rect class="cls-1" x="120.33" y="60.16" width="60.16" height="60.16"/>
+          <polygon class="cls-4" points="180.49 120.33 120.33 120.33 120.33 180.49 180.49 180.49 180.49 120.33"/>
+          <polygon class="cls-1" points="240.66 120.33 180.49 120.33 180.49 180.49 240.66 180.49 240.66 120.33"/>
+          <rect class="cls-4" x="60.16" y="60.16" width="60.16" height="60.16"/>
+          <rect class="cls-1" x="0" y="60.16" width="60.16" height="60.16"/>
+          <polygon class="cls-4" points="60.16 120.33 0 120.33 0 180.49 60.16 180.49 60.16 120.33"/>
+          <polygon class="cls-1" points="120.33 120.33 60.16 120.33 60.16 180.49 120.33 180.49 120.33 120.33"/>
+        </g>
+        <g>
+          <polygon class="cls-4" points="180.49 0 120.33 0 120.33 60.16 180.49 60.16 180.49 0"/>
+          <polygon class="cls-1" points="240.66 0 180.49 0 180.49 60.16 240.66 60.16 240.66 0"/>
+          <polygon class="cls-4" points="60.16 0 0 0 0 60.16 60.16 60.16 60.16 0"/>
+          <polygon class="cls-1" points="120.33 0 60.16 0 60.16 60.16 120.33 60.16 120.33 0"/>
+        </g>
+      </g>
+    </pattern>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect class="cls-2" width="1865.26" height="939.99"/>
+      <rect class="cls-2" width="1865.26" height="939.99"/>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -11,6 +12,7 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
     //[SerializeField] private float rotationLimit = 40;
     //[SerializeField] private float rotationSpeed = 15;
 
+    private bool isLocked = false;
     private bool isClicked = false;
     //private bool isPressed = false;
 
@@ -27,19 +29,34 @@ public class VirtualButton : MonoBehaviour, IPointerDownHandler, IPointerUpHandl
 
     public void OnPointerDown(PointerEventData pointerEventData)
     {
-        //isPressed = true;
         isClicked = true;
         buttonAnimation.SetBool("isClicked", true);
     }
 
     public void OnPointerUp(PointerEventData pointerEventData)
     {
-        //isPressed = false;
         buttonAnimation.SetBool("isClicked", false);
+    }
+
+    public void LockButton()
+    {
+        isLocked = true;
+        buttonAnimation.SetBool("Blocked", true);
+    }
+
+    public void UnlockButton()
+    {
+        isLocked = false;
+        buttonAnimation.SetBool("Blocked", false);
     }
 
     public bool IsClicked()
     {
+        if (isLocked)
+        {
+            isClicked = false;
+            return false;
+        }
         if (isClicked)
         {
             isClicked = false;

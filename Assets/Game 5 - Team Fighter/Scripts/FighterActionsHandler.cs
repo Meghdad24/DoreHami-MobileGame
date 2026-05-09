@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.Android.Gradle;
 using UnityEngine;
 
 public class FighterActionsHandler : MonoBehaviour
@@ -14,8 +15,8 @@ public class FighterActionsHandler : MonoBehaviour
     private bool canAttack = true;
     private bool canEmergencyDefeat = true;
 
-    [SerializeField] private float guardTime;
-    [SerializeField] private float coolDownTime;
+    [SerializeField] private float guardTime = 3;
+    [SerializeField] private float gaurdCoolDownTime = 5;
 
     void Update()
     {
@@ -63,9 +64,14 @@ public class FighterActionsHandler : MonoBehaviour
     {
         canEmergencyDefeat = false;
         fighter.ClosingGuard();
+        attackButton.LockButton();
+        emergencyDefeatButton.LockButton();
+        StartCoroutine(animationManager.FighterGaurding(guardTime));
         yield return new WaitForSeconds(guardTime);
         fighter.OpeningGuard();
-        yield return new WaitForSeconds(coolDownTime);
+        attackButton.UnlockButton();
+        yield return new WaitForSeconds(gaurdCoolDownTime);
+        emergencyDefeatButton.UnlockButton();
         canEmergencyDefeat = true;
     }
 }

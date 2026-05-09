@@ -463,6 +463,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 2
+  speedUnit: 0.1
   cursorLine: {fileID: 9121962030586502646}
   rollerWidth: 20
   successZone: {fileID: 5243686425669831468}

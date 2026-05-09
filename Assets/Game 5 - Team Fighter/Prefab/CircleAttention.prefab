@@ -65,8 +65,8 @@ MonoBehaviour:
   maxScale: 3
   speed: 1
   currentScale: 0
-  successMinScale: 1.85
-  successMaxScale: 2.42
+  successMinScale: 1.66
+  successMaxScale: 2.4
   showGizmos: 1
 --- !u!1 &5475478413406662424
 GameObject:

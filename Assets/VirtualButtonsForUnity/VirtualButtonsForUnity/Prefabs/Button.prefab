@@ -240,6 +240,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed2f7e1ca694477a5a5f9f0d35c6d395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buttonAnimation: {fileID: 6063740724462623211}
 --- !u!95 &6063740724462623211
 Animator:
   serializedVersion: 7

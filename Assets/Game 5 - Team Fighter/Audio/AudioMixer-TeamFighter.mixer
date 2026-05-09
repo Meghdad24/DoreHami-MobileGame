@@ -103,6 +103,7 @@ AudioMixerController:
     - f4c8498ea622bc14889e94b354d81b3e
     - 64481ee5300a4a147a5dba393361d3e1
     - 7292adcb6da8cb04da7efcdb6f1c439c
+    - 8760b4c5a2332ea4bbb63c4a65e42a34
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -118,6 +119,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: -3646088950174840146}
   - {fileID: 53507889267931275}
+  - {fileID: 7834058911109516919}
   m_Volume: 409ee692347c1fe4eb1a7b73fe2651a5
   m_Pitch: a5b00e9cc250148468fe05b3b2730069
   m_Send: 00000000000000000000000000000000
@@ -301,6 +303,20 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &7028289893829566509
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: e94953604f81c474ca97939f6281dbc1
+  m_EffectName: Attenuation
+  m_MixLevel: 0f8b913061dc69c4fb080fea2606316d
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &7491201350762803924
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -315,6 +331,25 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!243 &7834058911109516919
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GaurdPunch
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 8760b4c5a2332ea4bbb63c4a65e42a34
+  m_Children: []
+  m_Volume: caa9937f60614f54da8d41dc93093347
+  m_Pitch: 4578a49ee8678ad468ae3c928f7bf4cc
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 7028289893829566509}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!244 &7924681290443870101
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
