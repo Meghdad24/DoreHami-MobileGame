@@ -14,11 +14,13 @@ public class BallAreaChecker : MonoBehaviour
         {
             if (collision.gameObject.name.Equals("RedLine"))
             {
+                AudioManagerBB.instance.ballTouchTheLapPlay();
                 scoreManager.ChangeScore((int)PlayerColor.Color.RED, 1);
                 RespawnBall();
             }
             else if (collision.gameObject.name.Equals("BlueLine"))
             {
+                AudioManagerBB.instance.ballTouchTheLapPlay();
                 scoreManager.ChangeScore((int)PlayerColor.Color.BLUE, 1);
                 RespawnBall();
             }

@@ -9,7 +9,7 @@ public class ShootAreaHandler : MonoBehaviour
     [Header("State")]
     [SerializeField] private bool canShooting = true;
     [SerializeField] private bool flip = false;
-
+    private int ammo = 1;
     [Header("Shoot Area Setting")]
     [SerializeField] private float minRotation;
     [SerializeField] private float maxRotation;
@@ -31,19 +31,42 @@ public class ShootAreaHandler : MonoBehaviour
             if (flip)
                 isInRange = !isInRange;
 
-            if (isInRange && !canShooting)
+            if (isInRange && !canShooting && ammo > 0)
             {
                 canShooting = true;
                 if (CanObject != null) CanObject.gameObject.SetActive(true);
             }
             else if (!isInRange && canShooting)
             {
+                
                 canShooting = false;
                 if (CanObject != null) CanObject.gameObject.SetActive(false);
+            }
+            else if (!isInRange && ammo <= 0)
+            {
+                ammo = 1;
             }
 
             yield return null;
         }
+    }
+
+    public void shoot()
+    {
+        if (canShooting)
+        {
+            ammo =- 1;
+            if (ammo <= 0)
+            {
+                canShooting = false;
+                if (CanObject != null) CanObject.gameObject.SetActive(false);
+            }
+        }
+    }
+    public void setCanShooting(bool b)
+    {
+        canShooting = b;
+        CanObject.gameObject.SetActive(b);
     }
 
     public bool CanShooting()

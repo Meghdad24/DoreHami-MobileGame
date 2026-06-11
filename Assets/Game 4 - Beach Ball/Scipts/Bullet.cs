@@ -29,10 +29,14 @@ public class Bullet : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
-            PassAway();
+            {
+                AudioManagerBB.instance.bulletHitBallPlay();
+                PassAway();
+            }
 
         if (collision.gameObject.CompareTag("Wall") && collision.contactCount > 0)
         {
+            AudioManagerBB.instance.bulletHitWallPlay();
             Vector2 incomingVelocity = previousVelocity;
 
             if (incomingVelocity.sqrMagnitude <= Mathf.Epsilon)

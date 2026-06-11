@@ -233,9 +233,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shootAreaHandler: {fileID: 1885660460004887605}
+  bulletShootingSound: {fileID: 0}
   startOfVector: {fileID: 9042718810816207659}
   endOfVector: {fileID: 7152377087557041744}
-  shootForce: 0
+  shootForce: 8
   fireRate: 0.5
   shootButton: {fileID: 0}
   isShooting: 0

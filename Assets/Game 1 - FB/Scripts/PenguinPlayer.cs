@@ -16,6 +16,7 @@ public class PenguinPlayer : MonoBehaviour
 
     public AudioClip eatSound;
     public TextMeshProUGUI ScoreText;
+
     private int score;
 
     void Start()

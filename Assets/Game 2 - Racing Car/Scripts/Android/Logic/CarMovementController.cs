@@ -9,6 +9,8 @@ public class CarMovementController : MonoBehaviour
     [SerializeField, Range(0f, 1f)] private float driftFactor = 0.95f;
     [SerializeField, Range(0f, 1f)] private float steerDeadZone = 0.5f;
 
+    [SerializeField] private AudioManagerRC audioManagerRC;
+
     private Rigidbody2D rb;
     private Vector2 inputVector;
 
@@ -84,4 +86,9 @@ public class CarMovementController : MonoBehaviour
 
     public float GetSpeed() { return rb.linearVelocity.magnitude; }
     public float GetMaxSpeed() { return maxSpeed; }
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        audioManagerRC.playHitAudio();
+    }
 }

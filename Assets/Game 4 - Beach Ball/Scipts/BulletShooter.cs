@@ -61,10 +61,12 @@ public class BulletShooter : MonoBehaviour
     IEnumerator Shoot()
     {
         isShooting = true;
+        shootAreaHandler.shoot();
 
         Vector3 shootDirection = (endOfVector.position - startOfVector.position).normalized;
 
         GameObject bullet = Instantiate(bulletPrefab, startOfVector.position, Quaternion.identity);
+        AudioManagerBB.instance.shotBulletPlay();
         Rigidbody2D rb = bullet.GetComponent<Rigidbody2D>();
 
         if (rb != null) rb.AddForce(shootDirection * shootForce, ForceMode2D.Impulse);

@@ -169,11 +169,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fc7a7b74a09ad84b8b8e3a90ff43159, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  forwardAcceleration: 500
-  steerSpeed: 7
-  maxSpeed: 15
-  driftFactor: 0.98
-  steerDeadZone: 0.1
+  forwardAcceleration: 20
+  steerSpeed: 15
+  maxSpeed: 3
+  driftFactor: 0.95
+  steerDeadZone: 0.5
+  audioManagerRC: {fileID: 0}
 --- !u!50 &777565149814072224
 Rigidbody2D:
   serializedVersion: 5
